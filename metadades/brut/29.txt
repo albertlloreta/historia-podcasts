@@ -1,0 +1,9 @@
+eg:1314|gue;pol|ES;FR|EUS;EUO|Catalunya|1|Lluís XIV de França|-|-|con|Joaquim Albareda|
+eg:1315|eco;gen;soc|ES|EUS|Barcelona|1|-|-|-|quo|Mercè Renom|
+eg:1316|pol;gen;dre|AR|AL|Buenos Aires|0|-|Procés de Reorganització Nacional|-|pro|David Serrano Blanquer|
+eg:1317|lit;art|AR|AL|Buenos Aires|1|Àngel Guimerà|-|-|cul|Joan Martori|
+eg:1318|cie;dre;med|IT|EUS|Torí|0|Cesare Lombroso|-|-|cul|Marc Balcells|
+eg:1319|gue;soc|ES|EUS|Barcelona|1|-|-|-|pro|Pere Badia Arroyo|
+eg:1320|quo;soc;arq|ES|EUS|Collserola|1|-|-|-|lloc|Pere Fàbregas i Margarit|
+eg:1321|cie;fil|ES;GB|EUS;EUO|-|1|Ramon Llull;Gottfried Wilhelm Leibniz;Ada Lovelace;Charles Babbage;Alan Turing|-|-|cul|Josep Maria Ganyet|
+eg:1322|mus;cul|ES|EUS|Catalunya|1|Pau Casals|-|-|cul|Jaume Ayats|

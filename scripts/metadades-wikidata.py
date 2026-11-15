@@ -8,7 +8,7 @@ import glob, json, os, sys, time, urllib.parse, urllib.request
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = f'{D}/metadades/wikidata-cache.json'
 API = 'https://www.wikidata.org/w/api.php'
-UA = {'User-Agent': 'historia.allr.cat metadades (albert.lloreta@gmail.com)'}
+UA = {'User-Agent': os.environ.get('WIKIDATA_UA', 'historia.allr.cat metadades (https://historia.allr.cat)')}
 COL = {'pers': 6, 'esdev': 7, 'lloc': 4}
 
 

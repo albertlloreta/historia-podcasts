@@ -15267,5 +15267,44 @@
 "qid": "Q189950",
 "label": "Óssip Mandelxtam",
 "desc": "poeta i assagista rus (1891-1938)"
+},
+"esdev|Procés de Reorganització Nacional": {
+"qid": "Q645986",
+"label": "Procés de Reorganització Nacional",
+"desc": "dictadura militar"
+},
+"lloc|Catalunya": {
+"qid": "Q5705",
+"label": "Catalunya",
+"desc": "país europeu constituït com a comunitat autònoma d'Espanya",
+"lat": 41.85,
+"lon": 1.5667
+},
+"lloc|Collserola": {
+"qid": "Q1463283",
+"label": "Collserola",
+"desc": "serra catalana",
+"lat": 41.4122,
+"lon": 2.0739
+},
+"pers|Ada Lovelace": {
+"qid": "Q7259",
+"label": "Ada Lovelace",
+"desc": "matemàtica anglesa (1815–1852)"
+},
+"pers|Charles Babbage": {
+"qid": "Q46633",
+"label": "Charles Babbage",
+"desc": "matemàtic, filòsof i enginyer anglès (1791–1871)"
+},
+"pers|Josep Sabadell": {
+"qid": "Q20004754",
+"label": "Josep Sabadell i Giol",
+"desc": "polític espanyol"
+},
+"pers|Lluís XIV de França": {
+"qid": "Q7742",
+"label": "Lluís XIV de França",
+"desc": "rei de França de 1643 a 1715"
 }
 }

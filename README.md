@@ -14,7 +14,7 @@ Episodis de podcasts d'història en català endreçats en ordre cronològic. Dis
 
 [En Guàrdia](https://www.3cat.cat/3cat/en-guardia/) és el programa d'història de Catalunya Ràdio, dirigit i presentat per Enric Calpena, amb l'historiador Josep Maria Solé i Sabaté.
 
-`episodis-en-guardia.json` conté 1314 episodis (sense promocions ni reemissions duplicades), gairebé tots amb descripció i any històric assignat. Uns 300 episodis antics no tenen la sinopsi original disponible enlloc (ni a 3cat.cat ni a iVoox ni a Wayback Machine); se'ls ha escrit una nota factual breu i un any a partir del títol. Només 16 episodis (temes massa genèrics: "La sardana", "Eurovisió"...) queden sense any assignat, i 2 sense cap descripció.
+`episodis-en-guardia.json` conté 1323 episodis (sense promocions ni reemissions duplicades), gairebé tots amb descripció i any històric assignat. Uns 300 episodis antics no tenen la sinopsi original disponible enlloc (ni a 3cat.cat ni a iVoox ni a Wayback Machine); se'ls ha escrit una nota factual breu i un any a partir del títol. Només 16 episodis (temes massa genèrics: "La sardana", "Eurovisió"...) queden sense any assignat, i 2 sense cap descripció.
 
 **Actualitzar amb episodis nous**: `python3 scripts/sync-en-guardia.py --write` — llegeix el feed RSS del podcast, detecta els episodis nous i en resol l'enllaç via el cercador de 3cat.cat. Cal assignar manualment `data_historica` als episodis nous (llegint la descripció) abans de desplegar.
 
