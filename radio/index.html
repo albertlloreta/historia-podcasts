@@ -78,6 +78,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 #play svg { width: 38px; height: 38px; fill: currentColor; }
 #play[aria-busy=true] svg { animation: puls 1s ease-in-out infinite alternate; }
 @keyframes puls { to { opacity: .35; } }
+.sona { display: flex; align-items: center; gap: .5rem; margin-bottom: .35rem; line-height: 1.4; }
+.sona::before { content: ''; width: .55rem; height: .55rem; border-radius: 50%; background: var(--agulla); }
 h1 a { text-decoration: none; }
 h1 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 h1 { font: 400 clamp(1.8rem, 5vw, 3.1rem)/1.1 var(--titol); text-wrap: balance; overflow-wrap: break-word; }
@@ -144,10 +146,11 @@ footer p + p { margin-top: .5rem; }
   /* La regla dels anys no hi cap bé: en queda la data, en text */
   .dial { order: 1; height: auto; margin-top: auto; padding: 5rem 1.35rem 0; }
   .franja, .agulla { display: none; }
-  .any { position: static; transform: none; height: auto; padding: 0; background: none; color: inherit; opacity: .85; font-size: .95rem; font-weight: 400; line-height: 1.4; }
-  .ara { order: 2; grid-template-columns: auto minmax(0, 1fr); gap: 0 .8rem; align-items: center; padding-top: .35rem; padding-bottom: 1.75rem; }
+  .any { position: static; transform: none; height: auto; padding: 0; background: none; color: inherit; opacity: .85; font-size: .95rem; font-weight: 400; line-height: 1.4; text-align: right; }
+  .ara { order: 2; grid-template-columns: auto minmax(0, 1fr); gap: 0 .8rem; align-items: center; margin-top: -1.33rem; padding-top: 0; padding-bottom: 1.75rem; } /* «Ara sona» comparteix línia amb la data */
   .que { display: contents; }
-  h1, .temps, #avis, .control { grid-column: 1 / -1; }
+  .sona, h1, .temps, #avis, .control { grid-column: 1 / -1; }
+  .sona { font-size: .95rem; margin-bottom: .3rem; }
   h1 { order: 1; font-size: clamp(1.8rem, 8.6vw, 2.3rem); }
   #logo { order: 2; width: 44px; height: 44px; margin-top: 1rem; }
   .qui { order: 3; margin-top: 1rem; font-size: .95rem; line-height: 1.4; }
@@ -194,6 +197,7 @@ footer p + p { margin-top: .5rem; }
       <label id="volum"><input type="range" min="0" max="1" step="0.02" value="1" aria-label="Volum"></label>
     </div>
     <div class="que">
+      <p class="sona" id="sona" hidden>Ara sona:</p>
       <h1><a id="titol" target="_blank">Sintonitzant…</a></h1>
       <p class="qui" id="qui"></p>
       <div class="temps"><div class="barra"><i id="fet"></i></div><p><span id="fa"></span><span id="queden"></span></p></div>
@@ -430,7 +434,7 @@ async function pintaFons() {
 let actual = null, dades = null;
 function pinta(f) {
   mouDial(f);
-  $('titol').textContent = f.titol; $('titol').href = `/#${new URLSearchParams({ cap: f.clau })}`; $('titol').title = 'Veure’l a la cronologia';
+  $('sona').hidden = false; $('titol').textContent = f.titol; $('titol').href = `/#${new URLSearchParams({ cap: f.clau })}`; $('titol').title = 'Veure’l a la cronologia';
   $('qui').replaceChildren(filtre('font', f.font, FONTS[f.font]), f.veus?.length ? `, amb ${new Intl.ListFormat('ca').format(f.veus)}` : '');
   $('logo').src = `img/${LOGOS[f.font]}.webp`; $('logo').alt = FONTS[f.font]; $('logo').hidden = false;
   $('descripcio').textContent = f.descripcio || 'Aquest capítol no té descripció.';
