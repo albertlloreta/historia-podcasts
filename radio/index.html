@@ -128,23 +128,47 @@ footer p { max-width: 75ch; }
 footer p + p { margin-top: .5rem; }
 #xifres { font: 400 1.35rem/1.3 var(--titol); color: var(--fg); margin-bottom: .9rem; text-wrap: balance; }
 
+/* ── Mòbil: una pantalla tranquil·la, amb l'obra a dalt i el capítol i el botó a baix ── */
 @media (max-width: 680px) {
-  .wrap { padding: 0 1.15rem; }
-  .cap { padding-top: .9rem; }
-  .nom { font-size: 1.15rem; }
-  #oients { order: 1; flex: 0 0 100%; text-align: left; font-size: .84rem; opacity: .8; }
-  .lema { font-size: .84rem; }
-  .credit { font-size: .74rem; line-height: 1.35; }
-  #oients { font-size: .88rem; }
-  .ara { grid-template-columns: auto 1fr; padding-top: 1.4rem; padding-bottom: 1.5rem; }
-  .ara .control { order: 2; justify-self: end; }
-  #logo { order: 1; width: 92px; height: 92px; margin-bottom: 1rem; }
-  .ara > div:not(.control) { order: 3; grid-column: 1 / -1; }
+  .wrap { padding: 0 1.35rem; }
+  .escena { display: flex; flex-direction: column; min-height: 90vh; min-height: 90svh; }
+  .escena > .wrap { width: 100%; }
+  .fons { bottom: 36%; }
+  .fons::after { background: linear-gradient(0deg, var(--dial) 0, color-mix(in srgb, var(--dial) 72%, transparent) 28%, color-mix(in srgb, var(--dial) 18%, transparent) 55%, color-mix(in srgb, var(--dial) 22%, transparent) 76%, color-mix(in srgb, var(--dial) 88%, transparent)); }
+  .fons img { height: 100%; animation-name: deriva-costat; }
+  @keyframes deriva-costat { from { object-position: 25% 50%; } to { object-position: 75% 50%; } }
+  .cap { flex-wrap: nowrap; padding-top: 1.1rem; }
+  .nom { font-size: 1.1rem; white-space: nowrap; }
+  .lema { display: none; }
+  #oients { font-size: .78rem; opacity: .8; overflow: hidden; text-overflow: ellipsis; }
+  /* La regla dels anys no hi cap bé: en queda la data, en text */
+  .dial { order: 1; height: auto; margin-top: auto; padding: 5rem 1.35rem 0; }
+  .franja, .agulla { display: none; }
+  .any { position: static; transform: none; height: auto; padding: 0; background: none; color: inherit; opacity: .85; font-size: .95rem; font-weight: 400; line-height: 1.4; }
+  .ara { order: 2; grid-template-columns: auto minmax(0, 1fr); gap: 0 .8rem; align-items: center; padding-top: .35rem; padding-bottom: 1.75rem; }
+  .que { display: contents; }
+  h1, .temps, #avis, .control { grid-column: 1 / -1; }
+  h1 { order: 1; font-size: clamp(1.8rem, 8.6vw, 2.3rem); }
+  #logo { order: 2; width: 44px; height: 44px; margin-top: 1rem; }
+  .qui { order: 3; margin-top: 1rem; font-size: .95rem; line-height: 1.4; }
+  #logo[hidden] + .qui, .qui:only-child { grid-column: 1 / -1; }
+  .temps { order: 4; margin-top: 1.5rem; }
+  .barra { height: 2px; }
+  .temps p { font-size: .8rem; opacity: .8; }
+  #avis { order: 5; }
+  .control { order: 6; justify-self: center; margin-top: 1rem; }
+  #play { width: 76px; height: 76px; }
+  #play svg { width: 32px; height: 32px; }
   #volum { display: none; }
-  .info { grid-template: 'text' auto 'mapa' auto 'dades' auto / minmax(0, 1fr); gap: 1.9rem; }
-  ul { grid-template-columns: 1fr; gap: .85rem; }
-  .info { padding-top: 1.25rem; }
-  .llistes { margin-top: 2rem; padding-top: 1.75rem; }
+  .credit { font-size: .74rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .info { grid-template: 'text' auto 'mapa' auto 'dades' auto / minmax(0, 1fr); gap: 2.25rem; padding-top: 1.75rem; }
+  .text p { font-size: 1.02rem; }
+  dl { gap: .7rem; }
+  dl > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .75rem; align-items: baseline; }
+  ul { grid-template-columns: 1fr; gap: 1.1rem; }
+  li a { text-decoration: none; }
+  .llistes { margin-top: 2.25rem; padding-top: 2rem; }
+  #xifres { font-size: 1.2rem; }
 }
 </style>
 </head>
