@@ -48,14 +48,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (prefers-reduced-motion: reduce) { .fons img { animation: none; top: -25%; transition: none; } }
 .credit { padding-top: .45rem; font-size: .8rem; color: var(--muted); text-align: right; min-height: 1.7rem; }
 .cap { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .3rem 1rem; padding-top: 1.1rem; }
-.nom { font: 400 1.35rem/1.1 var(--titol); }
+.nom { font: 400 1.6rem/1.1 var(--titol); }
 #ones { font: 600 .86em/1 var(--sans); letter-spacing: -.01em; margin-right: .06em; }
 /* Senyal mal sintonitzat: les línies del text desplaçades de costat. Està quiet; només salta en tocar-lo o en engegar la ràdio */
 #ones { display: inline-block; white-space: nowrap; padding: .15em 0; filter: url(#glitch); }
 .lema { flex: 0 0 100%; font-size: .95rem; line-height: 1.4; text-wrap: balance; }
 .nom a { text-decoration: none; }
 .nom a:hover { text-decoration: underline; }
-#oients { white-space: nowrap; font-size: 0.95rem; text-align: right; font-variant-numeric: tabular-nums; min-height: 1.55em; }
+#oients { white-space: nowrap; font-size: 1.05rem; text-align: right; font-variant-numeric: tabular-nums; min-height: 1.55em; }
 
 /* ── Dial: la franja dels anys corre sota una agulla fixa, que porta l'any ── */
 .dial { position: relative; height: 78px; overflow: hidden; }
@@ -141,13 +141,13 @@ footer p + p { margin-top: .5rem; }
   .escena { display: flex; flex-direction: column; min-height: 90vh; min-height: 90svh; }
   .escena > .wrap { width: 100%; }
   .fons { bottom: 36%; }
-  .fons::after { background: linear-gradient(0deg, var(--dial) 0, color-mix(in srgb, var(--dial) 72%, transparent) 28%, color-mix(in srgb, var(--dial) 18%, transparent) 55%, color-mix(in srgb, var(--dial) 22%, transparent) 76%, color-mix(in srgb, var(--dial) 88%, transparent)); }
+  .fons::after { background: linear-gradient(0deg, var(--dial) 0, color-mix(in srgb, var(--dial) 72%, transparent) 28%, color-mix(in srgb, var(--dial) 18%, transparent) 55%, color-mix(in srgb, var(--dial) 22%, transparent) 70%, color-mix(in srgb, var(--dial) 72%, transparent) 86%, color-mix(in srgb, var(--dial) 88%, transparent)); }
   .fons img { height: 100%; animation-name: deriva-costat; }
   @keyframes deriva-costat { from { object-position: 25% 50%; } to { object-position: 75% 50%; } }
-  .cap { flex-wrap: nowrap; padding-top: 1.1rem; }
-  .nom { font-size: 1.1rem; white-space: nowrap; }
+  .cap { flex-direction: column; flex-wrap: nowrap; gap: .25rem; padding-top: 1.1rem; }
+  .nom { font-size: 1.4rem; white-space: nowrap; }
   .lema { display: none; }
-  #oients { font-size: .78rem; opacity: .8; overflow: hidden; text-overflow: ellipsis; }
+  #oients { font-size: .92rem; overflow: hidden; text-overflow: ellipsis; }
   /* La regla dels anys no hi cap bé: en queda la data, en text */
   .dial { order: 1; height: auto; margin-top: auto; padding: 5rem 1.35rem 0; }
   .franja, .agulla { display: none; }
