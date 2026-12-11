@@ -92,8 +92,13 @@ h1 { font: 400 clamp(1.6rem, 3.6vw, 2.25rem)/1.15 var(--titol); text-wrap: balan
 .temps p { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.4rem; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
 #avis { margin-top: 0.75rem; font-size: 0.95rem; }
 #avis:empty { display: none; }
-#volum { display: flex; align-items: center; gap: .5rem; margin-top: .9rem; width: 92px; }
-#volum input { width: 100%; accent-color: var(--agulla); }
+#volum { display: flex; align-items: center; gap: .3rem; margin-top: .7rem; width: 92px; }
+#volum input { flex: 1; min-width: 0; accent-color: var(--agulla); }
+#mut { flex: none; display: grid; place-items: center; width: 26px; height: 26px; margin-left: -3px; }
+#mut svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+#mut .caixa { fill: currentColor; stroke-linejoin: round; }
+#mut .creu, #volum.mut .ona, #volum.fluix .gran { display: none; }
+#volum.mut .creu { display: block; }
 
 .info { display: grid; grid-template: 'text dades' auto 'mapa dades' 1fr / minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem 3.5rem; padding-top: 1.25rem; }
 .text { grid-area: text; } .mapa { grid-area: mapa; } dl { grid-area: dades; }
@@ -194,7 +199,10 @@ footer p + p { margin-top: .5rem; }
   <section class="ara wrap">
     <div class="control">
       <button id="play" aria-label="Escolta la ràdio"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="icona" d="M7 4.5v15l13-7.5z"/></svg></button>
-      <label id="volum"><input type="range" min="0" max="1" step="0.02" value="1" aria-label="Volum"></label>
+      <div id="volum">
+        <button id="mut" aria-label="Silencia" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="caixa" d="M3 9.5v5h3.5L11.5 19V5L6.5 9.5z"/><path class="ona" d="M14.8 9.2a4 4 0 0 1 0 5.6"/><path class="ona gran" d="M17.4 6.6a7.7 7.7 0 0 1 0 10.8"/><path class="creu" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button>
+        <input type="range" min="0" max="1" step="0.02" value="1" aria-label="Volum">
+      </div>
     </div>
     <div class="que">
       <p class="sona" id="sona" hidden>Ara sona:</p>
@@ -545,8 +553,16 @@ audio.addEventListener('error', () => { if (audio.getAttribute('src')) falla(gen
 audio.addEventListener('ended', () => { if (sonant && actual.fi - ara() < 45 && actual.fi > ara()) batec(true); });
 // Pausa feta pel sistema (auriculars, trucada): en una ràdio és aturar-la
 audio.addEventListener('pause', () => { if (sonant && !audio.ended && audio.getAttribute('src') && audio.readyState > 2) para(); });
-const vol = $('volum').firstElementChild;
-vol.oninput = () => { audio.volume = vol.value; };
+const vol = $('volum').querySelector('input');
+let volAbans = 1;
+function posaVolum(v) {
+  audio.volume = vol.value = v;
+  if (v > 0) volAbans = v;
+  $('volum').className = !v ? 'mut' : v < .5 ? 'fluix' : '';
+  $('mut').setAttribute('aria-pressed', !v);
+}
+vol.oninput = () => posaVolum(+vol.value);
+$('mut').onclick = () => posaVolum(audio.volume ? 0 : volAbans);
 if ('mediaSession' in navigator) {
   navigator.mediaSession.setActionHandler('play', posa);
   for (const a of ['pause', 'stop']) try { navigator.mediaSession.setActionHandler(a, para); } catch {}
