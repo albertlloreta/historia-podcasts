@@ -24,6 +24,7 @@
 <link rel="preload" href="fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Fonts locals (OFL), subconjuntades amb les lletres del títol */
+@font-face { font-family: 'DM Serif sencera'; font-display: swap; src: url(radio/fonts/dm-serif-display.woff2) format('woff2'); } /* tot l'alfabet: títols de la tira de la ràdio */
 @font-face { font-family: 'Cinzel'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/cinzel.woff2) format('woff2'); }
 @font-face { font-family: 'DM Serif Display'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/dm-serif-display.woff2) format('woff2'); }
 @font-face { font-family: 'IM Fell English'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/im-fell-english.woff2) format('woff2'); }
@@ -115,6 +116,23 @@ a { color: inherit; }
 .t-l[data-era="3"] { font-family: 'IM Fell English', serif; font-style: italic; font-weight: 400; }
 .t-l[data-era="4"] { font-family: 'Special Elite', monospace; font-weight: 400; }
 
+/* ── Tira de la ràdio: una línia prima amb el nom i quanta gent escolta ── */
+.tira { display: block; background: #002b36; color: #fdf6e3; text-decoration: none; font-size: .82rem; line-height: 1.3; }
+@media (prefers-color-scheme: dark) { .tira { background: #24232c; color: #fadac3; } }
+.tira:focus-visible { outline-offset: -3px; }
+.tira-in { display: flex; align-items: center; gap: .5rem; min-height: 34px; white-space: nowrap; }
+.tira-play { flex: none; display: grid; color: #f0644d; }
+.tira-play svg { width: 14px; height: 14px; }
+.tira b { font: 400 .95rem/1.3 'DM Serif sencera', Georgia, serif; }
+.tira:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.tira-lema { margin-left: .6rem; opacity: .85; }
+.tira-oients { margin-left: auto; font-size: .78rem; opacity: .75; }
+.tira-glitch { display: inline-block; font-weight: 600; padding: .15em 0; filter: url(#glitch); }
+@media (max-width: 800px) {
+  .tira .tira-in { flex-wrap: wrap; row-gap: 0; padding-top: .3rem; padding-bottom: .45rem; }
+  .tira-lema { order: 1; flex: 0 0 100%; margin: 0; font-size: .78rem; white-space: normal; }
+}
+
 /* ── Capçalera: il·lustració a sang (Préaulx) ── */
 .hero {
   position: relative;
@@ -187,6 +205,7 @@ a { color: inherit; }
 /* ── Episodis ── */
 .era-body { list-style: none; display: grid; gap: 3px; padding-top: 3px; }
 .ep {
+  min-width: 0;
   background: var(--row);
   border: 1px solid var(--row-border);
   border-radius: 4px;
@@ -198,7 +217,7 @@ a { color: inherit; }
 .ep[hidden] { display: none; }
 .ep-row {
   display: grid;
-  grid-template-columns: 7.5rem 1fr auto 2.25rem;
+  grid-template-columns: 7.5rem minmax(0, 1fr) fit-content(45%) 2.25rem;
   align-items: baseline;
   gap: 1rem;
   padding: 0.75rem 1rem;
@@ -207,7 +226,7 @@ a { color: inherit; }
 .ep-when { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ep-title { font-family: var(--serif); font-size: 1rem; line-height: 1.4; }
 .ep-row:hover .ep-title { color: var(--accent); }
-.ep-src { font-size: 0.7rem; color: var(--faint); white-space: nowrap; letter-spacing: 0.02em; }
+.ep-src { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 0.7rem; color: var(--faint); white-space: nowrap; letter-spacing: 0.02em; }
 .ep-play {
   align-self: center; justify-self: end;
   width: 2rem; height: 2rem;
@@ -393,6 +412,20 @@ a { color: inherit; }
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="glitch" x="-15%" y="-10%" width="130%" height="120%" color-interpolation-filters="sRGB">
+  <feTurbulence id="g-soroll" type="fractalNoise" baseFrequency="0.002 0.28" numOctaves="1" seed="7"/>
+  <feColorMatrix values="1 0 0 0 0  0 0 0 0 .5  0 0 0 0 0  0 0 0 0 1" result="n"/>
+  <feDisplacementMap id="g-desp" in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="t"/>
+  <feOffset id="g-vermell" in="t" dx="-1.2" result="a"/><feFlood flood-color="#ff3b2f"/><feComposite in2="a" operator="in" result="v"/>
+  <feOffset id="g-blau" in="t" dx="1.2" result="b"/><feFlood flood-color="#22c7d6"/><feComposite in2="b" operator="in" result="c"/>
+  <feMerge><feMergeNode in="v"/><feMergeNode in="c"/><feMergeNode in="t"/></feMerge>
+</filter></svg>
+<a class="tira" id="tira" href="/radio/" target="_blank"><span class="wrap tira-in">
+  <span class="tira-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="tira-nom"><span class="tira-glitch">La ràdio d’</span><b>historia.allr.cat</b></span>
+  <span class="tira-lema">Ràdio digital 24/7 que emet capítols d’història en català.</span>
+  <span class="tira-oients" id="tira-oients"></span>
+</span></a>
 <header class="hero">
   <div class="wrap hero-in">
     <a class="title-link" href="/" title="Inici"><h1 class="page-title" id="page-title" aria-label="Història en pòdcasts">Història en pòdcasts</h1></a>
@@ -571,6 +604,7 @@ const REG = { EUS: 'Europa meridional', EUO: 'Europa occidental', EUC: 'Europa c
 const TIP = { bio: 'Biografia', con: 'Conflicte', pro: 'Procés polític o social', quo: 'Vida quotidiana', cul: 'Cultura i idees', lloc: "Història d'un lloc", deb: 'Debat i historiografia' };
 // Filtre per etiqueta clicada (personatge, esdeveniment, lloc o civilització): { k, v }
 let currentTag = null;
+let perEnllac = false;   // s'ha arribat des d'un enllaç a un filtre: les èpoques es mostren obertes
 const currentF = { tema: '', regio: '', tipus: '', cat: false };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -785,6 +819,7 @@ async function init() {
   applyFilters();
   updateFoldAll();
   restorePlayer();
+  obreEnllac();
 }
 
 
@@ -825,6 +860,8 @@ function matchTag(ep, tag) {
     case 'pers':  return (ep.personatges || []).some(p => p.nom === tag.v);
     case 'esdev': return (ep.esdeveniments || []).some(p => p.nom === tag.v);
     case 'civ':   return (ep.civilitzacions || []).includes(tag.v);
+    case 'pais':  return (ep.paisos || []).includes(tag.v);
+    case 'epoca': return ep._era === tag.v;
   }
   return true;
 }
@@ -849,10 +886,11 @@ function fillFilters() {
 
 function setTag(tag) {
   currentTag = tag;
-  const names = { lloc: 'Lloc', pers: 'Personatge', esdev: 'Esdeveniment', civ: 'Poble' };
+  const names = { lloc: 'Lloc', pers: 'Personatge', esdev: 'Esdeveniment', civ: 'Poble', pais: 'País', epoca: 'Època' };
+  const valor = t => (t.k === 'epoca' ? ERA_META[t.v].label : t.k === 'pais' ? new Intl.DisplayNames('ca', { type: 'region' }).of(t.v) : t.v);
   document.getElementById('f-pill').hidden = !tag;
   document.getElementById('pill-row').hidden = !tag;
-  document.getElementById('f-pill-txt').textContent = tag ? `${names[tag.k]}: ${tag.v}` : '';
+  document.getElementById('f-pill-txt').textContent = tag ? `${names[tag.k]}: ${valor(tag)}` : '';
   applyFilters();
   if (tag) window.scrollTo({ top: document.getElementById('main').offsetTop - controlsH(), behavior: 'smooth' });
 }
@@ -1082,8 +1120,8 @@ function applyFilters() {
     const c = counts[era] || 0;
     sections[era].el.hidden = c === 0;
     sections[era].countEl.textContent = `${c} ep.`;
-    // Amb una cerca activa, s'obren les èpoques amb resultats (sense tocar l'estat desat)
-    const shut = collapsed.has(era) && !(q && c > 0);
+    // Amb una cerca activa o venint d'un enllaç a un filtre, s'obren les èpoques amb resultats (sense tocar l'estat desat)
+    const shut = collapsed.has(era) && !((q || perEnllac) && c > 0);
     sections[era].el.classList.toggle('collapsed', shut);
     sections[era].el.querySelector('.era-toggle').setAttribute('aria-expanded', String(!shut));
   }
@@ -1166,14 +1204,52 @@ document.getElementById('search').addEventListener('input', e => {
 });
 
 // Esborra tots els filtres: fonts, cerca, Catalunya, desplegables i etiqueta
-document.getElementById('f-clear').addEventListener('click', () => {
+document.getElementById('f-clear').addEventListener('click', esborraFiltres);
+function esborraFiltres() {
+  perEnllac = false;
   currentPodcasts.clear();
   Object.values(DD).forEach(d => d.set([]));
   currentSearch = ''; document.getElementById('search').value = '';
   for (const k of Object.keys(currentF)) currentF[k] = k === 'cat' ? false : '';
   document.getElementById('f-cat').checked = false;
   setTag(null);
-});
+  // Sense això, en recarregar la pàgina tornaria el filtre de l'enllaç
+  if (filtreEnllac()) history.replaceState(null, '', location.pathname + location.search);
+}
+
+// Enllaços directes a un capítol (#cap=en-guardia:86613) o a un filtre (els fa servir la ràdio): #lloc=Roma, #pers=, #esdev=, #civ=, #pais=IT,
+// #cat=1, #epoca=medieval, #tema=gue, #regio=EUS, #font=en-guardia
+function filtreEnllac() {
+  const [k, v] = [...new URLSearchParams(location.hash.slice(1))][0] || [];
+  if (k === 'cat') return { k, v };
+  const valid = { tema: TEM, regio: REG, font: SOURCES, epoca: ERA_META }[k];
+  if (!v || (valid ? !Object.hasOwn(valid, v) : !['lloc', 'pers', 'esdev', 'civ', 'pais'].includes(k)) || (k === 'pais' && !/^[A-Z]{2}$/.test(v))) return null;
+  return { k, v };
+}
+function obreEnllac() {
+  const cap = new URLSearchParams(location.hash.slice(1)).get('cap');
+  const r = cap && rows.find(x => x.ep._key === cap);
+  if (r) {
+    history.scrollRestoration = 'manual';
+    if (!r.visible) esborraFiltres();
+    setCollapsed(r.era, false);
+    openRow(r.el);
+    scrollToRow(r.el);
+    return;
+  }
+  const f = filtreEnllac();
+  if (!f) return;
+  history.scrollRestoration = 'manual';
+  const hash = location.hash;
+  esborraFiltres();
+  history.replaceState(null, '', hash);
+  perEnllac = true;
+  if (f.k === 'tema' || f.k === 'regio') { currentF[f.k] = f.v; DD[f.k].set([f.v]); applyFilters(); }
+  else if (f.k === 'cat') { currentF.cat = true; document.getElementById('f-cat').checked = true; applyFilters(); }
+  else if (f.k === 'font') { currentPodcasts.add(f.v); DD.font.set([f.v]); applyFilters(); }
+  else setTag(f);
+}
+window.addEventListener('hashchange', obreEnllac);
 
 // Alçada de la barra de filtres i del reproductor, sempre al dia (canvien amb l'amplada i els filtres)
 const trackHeight = (id, prop) => new ResizeObserver(() =>
@@ -1561,6 +1637,34 @@ window.addEventListener('pagehide', savePos);
 })();
 
 init();
+
+/* ── Tira de la ràdio ── */
+(() => {
+  const tira = document.getElementById('tira');
+  // Quanta gent escolta: es demana cada mig minut
+  const OIENTS = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `http://${location.hostname}:8791/n` : 'https://radio-oients.albert-lloreta.workers.dev/n';
+  async function compta() {
+    if (document.hidden) return;
+    try {
+      const { n } = await (await fetch(OIENTS)).json();
+      document.getElementById('tira-oients').textContent = n < 1 ? 'Ara no escolta ningú' : n === 1 ? 'Una persona escoltant' : `${n.toLocaleString('ca-ES')} persones escoltant`;
+    } catch {}
+  }
+  compta(); setInterval(compta, 30000);
+  document.addEventListener('visibilitychange', compta);
+
+  const [soroll, desp, vermell, blau] = ['g-soroll', 'g-desp', 'g-vermell', 'g-blau'].map(id => document.getElementById(id));
+  const posa = (llavor, freq, força, color) => { soroll.setAttribute('seed', llavor); soroll.setAttribute('baseFrequency', `0.002 ${freq}`); desp.setAttribute('scale', força); vermell.setAttribute('dx', -color); blau.setAttribute('dx', color); };
+  let rellotge = 0;
+  tira.addEventListener('pointerenter', () => {
+    clearInterval(rellotge);
+    let n = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 9;
+    rellotge = setInterval(() => {
+      if (n-- <= 0) { clearInterval(rellotge); return posa(7, .28, 7, 1.2); }
+      posa(Math.floor(Math.random() * 99), .06 + Math.random() * .4, 8 + Math.random() * 26, 1 + Math.random() * 4);
+    }, 55);
+  });
+})();
 </script>
 </body>
 </html>

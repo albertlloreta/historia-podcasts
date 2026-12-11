@@ -1,0 +1,8 @@
+{
+  "name": "radio-oients",
+  "compatibility_date": "2026-09-01",
+  "main": "src/worker.js",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "SALA", "class_name": "Sala" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Sala"] }]
+}

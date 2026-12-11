@@ -1,0 +1,163 @@
+[
+ {
+  "f": "chauvet",
+  "era": "prehistoria",
+  "any": -30000,
+  "t": "Cavalls de la cova Chauvet (rèplica), fa uns 31.000 anys",
+  "pag": "https://commons.wikimedia.org/wiki/File:Paintings_from_the_Chauvet_cave_(museum_replica).jpg"
+ },
+ {
+  "f": "lascaux",
+  "era": "prehistoria",
+  "any": -17000,
+  "t": "Cova de Lascaux, fa uns 17.000 anys",
+  "pag": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+ },
+ {
+  "f": "mans",
+  "era": "prehistoria",
+  "any": -7300,
+  "t": "Cueva de las Manos, Patagònia, cap al 7300 aC",
+  "pag": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg"
+ },
+ {
+  "f": "cogul",
+  "era": "prehistoria",
+  "any": -5000,
+  "t": "Roca dels Moros del Cogul, calc de Joan Cabré, 1915",
+  "pag": "https://commons.wikimedia.org/wiki/File:Juan_Cabr%C3%A9_relev%C3%A9_de_Roca_dels_Moros_1915.jpg"
+ },
+ {
+  "f": "ur",
+  "era": "antiguitat",
+  "any": -2500,
+  "t": "Estendard d’Ur, cap al 2500 aC",
+  "pag": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg"
+ },
+ {
+  "f": "akrotiri",
+  "era": "antiguitat",
+  "any": -1600,
+  "t": "Fresc dels vaixells d’Akrotiri, Santorini, cap al 1600 aC",
+  "pag": "https://commons.wikimedia.org/wiki/File:Ship_procession_fresco,_part_4,_Akrotiri,_Greece.jpg"
+ },
+ {
+  "f": "nebamun",
+  "era": "antiguitat",
+  "any": -1350,
+  "t": "Nebamon caçant als aiguamolls, Tebes, cap al 1350 aC",
+  "pag": "https://commons.wikimedia.org/wiki/File:Tomb_of_Nebamun.jpg"
+ },
+ {
+  "f": "issos",
+  "era": "antiguitat",
+  "any": -100,
+  "t": "Mosaic d’Alexandre, Pompeia, cap al 100 aC",
+  "pag": "https://commons.wikimedia.org/wiki/File:Alexander_(Battle_of_Issus)_Mosaic.jpg"
+ },
+ {
+  "f": "livia",
+  "era": "antiguitat",
+  "any": -30,
+  "t": "Jardí pintat de la vil·la de Lívia, Roma, cap al 30 aC",
+  "pag": "https://commons.wikimedia.org/wiki/File:Villa_of_Livia_-_Garden_fresco_003.jpg"
+ },
+ {
+  "f": "bayeux",
+  "era": "medieval",
+  "any": 1070,
+  "t": "Tapís de Bayeux, cap al 1070",
+  "pag": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene51_Battle_of_Hastings_Norman_knights_and_archers.jpg"
+ },
+ {
+  "f": "taull",
+  "era": "medieval",
+  "any": 1123,
+  "t": "Pantocràtor de Sant Climent de Taüll, cap al 1123",
+  "pag": "https://commons.wikimedia.org/wiki/File:Pantocr%C3%A0tor_de_Ta%C3%BCll.jpg"
+ },
+ {
+  "f": "lorenzetti",
+  "era": "medieval",
+  "any": 1338,
+  "t": "Els efectes del bon govern, Ambrogio Lorenzetti, 1338-1339",
+  "pag": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Effects_of_Good_Government_in_the_city_-_Google_Art_Project.jpg"
+ },
+ {
+  "f": "atles",
+  "era": "medieval",
+  "any": 1375,
+  "t": "Atles català, Cresques Abraham, 1375",
+  "pag": "https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan_Abraham_Cresques_(cropped).jpg"
+ },
+ {
+  "f": "bruegel",
+  "era": "moderna",
+  "any": 1565,
+  "t": "Caçadors a la neu, Pieter Bruegel el Vell, 1565",
+  "pag": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg"
+ },
+ {
+  "f": "lepant",
+  "era": "moderna",
+  "any": 1571,
+  "t": "La batalla de Lepant, anònim, finals del segle XVI",
+  "pag": "https://commons.wikimedia.org/wiki/File:Battle_of_Lepanto_1571.jpg"
+ },
+ {
+  "f": "breda",
+  "era": "moderna",
+  "any": 1635,
+  "t": "La rendició de Breda, Diego Velázquez, 1635",
+  "pag": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg"
+ },
+ {
+  "f": "setge",
+  "era": "moderna",
+  "any": 1714,
+  "t": "El setge de Barcelona del 1714, gravat de Jacques Rigaud",
+  "pag": "https://commons.wikimedia.org/wiki/File:Setge_de_Barcelona_per_les_tropes_de_Felip_V,_1714.jpg"
+ },
+ {
+  "f": "qingming",
+  "era": "moderna",
+  "any": 1736,
+  "t": "Vora el riu durant el festival de Qingming, versió de la cort Qing, 1736",
+  "pag": "https://commons.wikimedia.org/wiki/File:Along_the_River_7-119-3.jpg"
+ },
+ {
+  "f": "goya",
+  "era": "contemporania",
+  "any": 1814,
+  "t": "El 3 de maig a Madrid, Francisco de Goya, 1814",
+  "pag": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_(cropped).jpg"
+ },
+ {
+  "f": "onada",
+  "era": "contemporania",
+  "any": 1831,
+  "t": "La gran onada de Kanagawa, Katsushika Hokusai, cap al 1831",
+  "pag": "https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg"
+ },
+ {
+  "f": "turner",
+  "era": "contemporania",
+  "any": 1844,
+  "t": "Pluja, vapor i velocitat, J. M. W. Turner, 1844",
+  "pag": "https://commons.wikimedia.org/wiki/File:Turner_-_Rain,_Steam_and_Speed_-_National_Gallery_file.jpg"
+ },
+ {
+  "f": "casas",
+  "era": "contemporania",
+  "any": 1900,
+  "t": "La càrrega, Ramon Casas, 1899-1903",
+  "pag": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_Charge.jpg"
+ },
+ {
+  "f": "terra",
+  "era": "contemporania",
+  "any": 1968,
+  "t": "La Terra des de l’òrbita de la Lluna, William Anders (NASA), 1968",
+  "pag": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+ }
+]

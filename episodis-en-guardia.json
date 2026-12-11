@@ -14772,7 +14772,7 @@
     "tematiques": ["gue", "soc"],
     "paisos": ["ES"],
     "regions": ["EUS"],
-    "lloc": {"nom": "Jesús", "qid": "Q3393002", "lat": 39.448, "lon": -0.3916},
+    "lloc": {"nom": "Jesús", "qid": "Q9011569", "lat": 40.8256, "lon": 0.5083},
     "ambit_catala": true,
     "periodes": ["contemporania"],
     "segles": [20, 20],
