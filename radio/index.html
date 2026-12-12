@@ -95,6 +95,14 @@ h1 { font: 400 clamp(1.6rem, 3.6vw, 2.25rem)/1.15 var(--titol); text-wrap: balan
 .temps p { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.4rem; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
 #avis { margin-top: 0.75rem; font-size: 0.95rem; }
 #avis:empty { display: none; }
+/* Temporitzador: la llista nativa, invisible, a sobre de l'etiqueta */
+.dorm { position: relative; display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem; padding: .35rem .85rem .35rem .7rem; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 999px; font-size: .88rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.dorm svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.dorm.on svg { fill: currentColor; }
+.dorm:hover { border-color: currentColor; }
+.dorm:focus-within { outline: 2px solid var(--agulla); outline-offset: 3px; }
+.dorm select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
+.dorm option { color: #222; background: #fff; }
 #volum { display: flex; align-items: center; gap: .3rem; margin-top: .7rem; width: 92px; }
 #volum input { flex: 1; min-width: 0; accent-color: var(--agulla); }
 #mut { flex: none; display: grid; place-items: center; width: 26px; height: 26px; margin-left: -3px; }
@@ -171,6 +179,7 @@ footer p + p { margin-top: .5rem; }
   #play { width: 76px; height: 76px; }
   #play svg { width: 32px; height: 32px; }
   #volum { display: none; }
+  .dorm { order: 7; grid-column: 1 / -1; justify-self: center; margin-top: 1.1rem; }
   .credit { font-size: .74rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .info { grid-template: 'text' auto 'mapa' auto 'dades' auto / minmax(0, 1fr); gap: 2.25rem; padding-top: 1.75rem; }
   .text p { font-size: 1.02rem; }
@@ -213,6 +222,18 @@ footer p + p { margin-top: .5rem; }
       <p class="qui" id="qui"></p>
       <div class="temps"><div class="barra"><i id="fet"></i></div><p><span id="fa"></span><span id="queden"></span></p></div>
       <p id="avis" role="alert"></p>
+      <label class="dorm" id="dorm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg><span id="dorm-text" aria-hidden="true">Temporitzador per dormir</span>
+        <select id="dorm-tria" aria-label="Temporitzador per dormir">
+          <option value="0">Sense temporitzador</option>
+          <option value="10">10 minuts</option>
+          <option value="20">20 minuts</option>
+          <option value="30">30 minuts</option>
+          <option value="45">45 minuts</option>
+          <option value="60">1 hora</option>
+          <option value="90">1 hora i mitja</option>
+          <option value="120">2 hores</option>
+          <option value="fi">Al final del capítol</option>
+        </select></label>
     </div>
     <img id="logo" width="136" height="136" alt="" hidden>
   </section>
@@ -528,8 +549,34 @@ function falla(g) {
   if (reintents++ < 3) { $('avis').textContent = 'S’ha perdut el senyal. Tornant a sintonitzar…'; const h = gen; setTimeout(() => { if (h === gen && sonant) sintonitza(); }, 2500 * reintents); }
   else $('avis').textContent = `Aquest capítol no es pot sentir ara mateix. La ràdio continua a les ${hora(actual.fi)} amb el següent.`;
 }
-function posa() { sonant = true; reintents = 0; boto(); diu(); sintonitza(); }
-function para() { sonant = false; gen++; audio.pause(); audio.removeAttribute('src'); audio.load(); $('avis').textContent = ''; $('play').removeAttribute('aria-busy'); boto(); diu(); }
+function posa() { sonant = true; reintents = 0; boto(); diu(); comptaDorm(); sintonitza(); }
+function para() { sonant = false; gen++; audio.pause(); audio.removeAttribute('src'); audio.load(); $('avis').textContent = ''; $('play').removeAttribute('aria-busy'); boto(); diu(); comptaDorm(); }
+
+// ── Temporitzador per dormir ── compta mentre sona; els últims vint segons abaixa el volum i atura la ràdio
+let dorm = '0', dormA = 0;
+function comptaDorm() {
+  dormA = !sonant || dorm === '0' ? 0 : Date.now() + (dorm === 'fi' ? (actual ? actual.fi - ara() - 1 : 60) : dorm * 60) * 1000;
+  audio.volume = vol.value;
+  pintaDorm();
+}
+function pintaDorm() {
+  const min = Math.ceil((dormA - Date.now()) / 60000);
+  const t = dorm === '0' ? 'Temporitzador per dormir' : dorm === 'fi' ? 'S’atura al final del capítol' : !dormA ? `S’aturarà al cap de ${dorm} min` : min > 1 ? `S’atura d’aquí a ${min} min` : 'S’atura d’aquí a menys d’un minut';
+  if ($('dorm-text').textContent !== t) $('dorm-text').textContent = t;
+  $('dorm').classList.toggle('on', dorm !== '0');
+}
+function adorm() { dorm = $('dorm-tria').value = '0'; para(); $('avis').textContent = 'La ràdio s’ha aturat. Bona nit.'; }
+function miraDorm() {
+  if (!sonant || !dormA) return;
+  const queden = (dormA - Date.now()) / 1000;
+  if (queden <= 0) return adorm();
+  audio.volume = vol.value * Math.min(1, queden / 20);
+  pintaDorm();
+}
+$('dorm-tria').onchange = e => { dorm = e.target.value; comptaDorm(); };
+// Amb la pantalla bloquejada els rellotges de la pàgina s'alenteixen; l'àudio continua avisant
+audio.addEventListener('timeupdate', miraDorm);
+setInterval(miraDorm, 1000);
 // Mig segon d'interferències al nom; després torna a quedar quiet
 let tGlitch = 0;
 function glitch() {
@@ -553,7 +600,7 @@ $('play').onclick = () => (sonant ? para() : posa());
 audio.addEventListener('playing', () => { $('play').removeAttribute('aria-busy'); $('avis').textContent = ''; reintents = 0; });
 audio.addEventListener('waiting', () => { if (sonant) $('play').setAttribute('aria-busy', 'true'); });
 audio.addEventListener('error', () => { if (audio.getAttribute('src')) falla(gen); });
-audio.addEventListener('ended', () => { if (sonant && actual.fi - ara() < 45 && actual.fi > ara()) batec(true); });
+audio.addEventListener('ended', () => { if (sonant && dorm === 'fi') return adorm(); if (sonant && actual.fi - ara() < 45 && actual.fi > ara()) batec(true); });
 // Pausa feta pel sistema (auriculars, trucada): en una ràdio és aturar-la
 audio.addEventListener('pause', () => { if (sonant && !audio.ended && audio.getAttribute('src') && audio.readyState > 2) para(); });
 const vol = $('volum').querySelector('input');
@@ -565,7 +612,7 @@ function posaVolum(v) {
   $('mut').setAttribute('aria-pressed', !v);
 }
 vol.oninput = () => posaVolum(+vol.value);
-$('mut').onclick = () => posaVolum(audio.volume ? 0 : volAbans);
+$('mut').onclick = () => posaVolum(+vol.value ? 0 : volAbans);
 if ('mediaSession' in navigator) {
   navigator.mediaSession.setActionHandler('play', posa);
   for (const a of ['pause', 'stop']) try { navigator.mediaSession.setActionHandler(a, para); } catch {}
@@ -619,7 +666,7 @@ async function batec(avanca) {
     if (p > 0 && Math.abs(p - audio.currentTime) > marge && p < audio.duration - 1) audio.currentTime = p;
   }
 }
-if (LOCAL) window.radio = { audio, puntFitxer, emissio, ara, estat: () => ({ actual, dades, sonant, desfase }), salta: s => { salt += s * 1000; actual = null; batec(); } };
+if (LOCAL) window.radio = { dormEn: s => { dormA = Date.now() + s * 1000; }, audio, puntFitxer, emissio, ara, estat: () => ({ actual, dades, sonant, desfase }), salta: s => { salt += s * 1000; actual = null; batec(); } };
 if (LOCAL) {
   const prova = (text, onclick) => el('button', { textContent: text, onclick, style: 'padding:.6rem 1rem;border-radius:4px;background:var(--fg);color:var(--bg)' });
   document.body.append(el('div', { style: 'position:fixed;right:1rem;bottom:1rem;display:flex;gap:.5rem' },
