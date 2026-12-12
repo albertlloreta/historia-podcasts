@@ -217,7 +217,7 @@ footer p + p { margin-top: .5rem; }
         <button id="mut" aria-label="Silencia" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="caixa" d="M3 9.5v5h3.5L11.5 19V5L6.5 9.5z"/><path class="ona" d="M14.8 9.2a4 4 0 0 1 0 5.6"/><path class="ona gran" d="M17.4 6.6a7.7 7.7 0 0 1 0 10.8"/><path class="creu" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button>
         <input type="range" min="0" max="1" step="0.02" value="1" aria-label="Volum">
       </div>
-      <label class="dorm" id="dorm" title="Temporitzador per dormir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg><span id="dorm-queda" aria-hidden="true">Temporitzador</span>
+      <label class="dorm" id="dorm" title="Temporitzador per dormir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg><span id="dorm-queda" aria-hidden="true">Dormir</span>
         <select id="dorm-tria" aria-label="Temporitzador per dormir">
           <option value="0">Sense temporitzador</option>
           <option value="10">10 minuts</option>
@@ -564,7 +564,7 @@ function comptaDorm() {
 function pintaDorm() {
   const min = Math.ceil((dormA - Date.now()) / 60000);
   const t = dorm === '0' ? 'Temporitzador per dormir' : dorm === 'fi' ? 'S’atura al final del capítol' : !dormA ? `S’aturarà al cap de ${dorm} min` : min > 1 ? `S’atura d’aquí a ${min} min` : 'S’atura d’aquí a menys d’un minut';
-  const q = dorm === '0' ? 'Temporitzador' : dorm === 'fi' ? 'Fi del capítol' : `${dormA ? Math.max(1, min) : dorm} min`;
+  const q = dorm === '0' ? 'Dormir' : dorm === 'fi' ? 'Fi del capítol' : `${dormA ? Math.max(1, min) : dorm} min`;
   if ($('dorm').title !== t) { $('dorm').title = t; $('dorm-tria').setAttribute('aria-label', t); }
   if ($('dorm-queda').textContent !== q) $('dorm-queda').textContent = q;
   $('dorm').classList.toggle('on', dorm !== '0');
