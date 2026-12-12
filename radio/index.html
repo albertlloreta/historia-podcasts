@@ -95,12 +95,13 @@ h1 { font: 400 clamp(1.6rem, 3.6vw, 2.25rem)/1.15 var(--titol); text-wrap: balan
 .temps p { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.4rem; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
 #avis { margin-top: 0.75rem; font-size: 0.95rem; }
 #avis:empty { display: none; }
-/* Temporitzador: la llista nativa, invisible, a sobre de l'etiqueta */
-.dorm { position: relative; display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem; padding: .35rem .85rem .35rem .7rem; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 999px; font-size: .88rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
-.dorm svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.control { width: 92px; }
+/* Temporitzador per dormir: la llista nativa, invisible, a sobre de la lluna i el text */
+.dorm { position: relative; display: flex; align-items: center; gap: .3rem; width: max-content; height: 26px; margin: .3rem 0 0 -3px; font-size: .78rem; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dorm svg { flex: none; width: 26px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round; }
 .dorm.on svg { fill: currentColor; }
-.dorm:hover { border-color: currentColor; }
-.dorm:focus-within { outline: 2px solid var(--agulla); outline-offset: 3px; }
+.dorm:hover span { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.dorm:focus-within { outline: 2px solid var(--agulla); outline-offset: 2px; }
 .dorm select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
 .dorm option { color: #222; background: #fff; }
 #volum { display: flex; align-items: center; gap: .3rem; margin-top: .7rem; width: 92px; }
@@ -179,7 +180,8 @@ footer p + p { margin-top: .5rem; }
   #play { width: 76px; height: 76px; }
   #play svg { width: 32px; height: 32px; }
   #volum { display: none; }
-  .dorm { order: 7; grid-column: 1 / -1; justify-self: center; margin-top: 1.1rem; }
+  .control { width: auto; display: grid; justify-items: center; }
+  .dorm { height: 36px; margin: 1rem 0 0; padding: 0 1rem 0 .7rem; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 999px; font-size: .88rem; }
   .credit { font-size: .74rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .info { grid-template: 'text' auto 'mapa' auto 'dades' auto / minmax(0, 1fr); gap: 2.25rem; padding-top: 1.75rem; }
   .text p { font-size: 1.02rem; }
@@ -215,14 +217,7 @@ footer p + p { margin-top: .5rem; }
         <button id="mut" aria-label="Silencia" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="caixa" d="M3 9.5v5h3.5L11.5 19V5L6.5 9.5z"/><path class="ona" d="M14.8 9.2a4 4 0 0 1 0 5.6"/><path class="ona gran" d="M17.4 6.6a7.7 7.7 0 0 1 0 10.8"/><path class="creu" d="m15.5 9.5 5 5m0-5-5 5"/></svg></button>
         <input type="range" min="0" max="1" step="0.02" value="1" aria-label="Volum">
       </div>
-    </div>
-    <div class="que">
-      <p class="sona" id="sona" hidden>Ara sona:</p>
-      <h1><a id="titol" target="_blank">Sintonitzant…</a></h1>
-      <p class="qui" id="qui"></p>
-      <div class="temps"><div class="barra"><i id="fet"></i></div><p><span id="fa"></span><span id="queden"></span></p></div>
-      <p id="avis" role="alert"></p>
-      <label class="dorm" id="dorm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg><span id="dorm-text" aria-hidden="true">Temporitzador per dormir</span>
+      <label class="dorm" id="dorm" title="Temporitzador per dormir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg><span id="dorm-queda" aria-hidden="true">Temporitzador</span>
         <select id="dorm-tria" aria-label="Temporitzador per dormir">
           <option value="0">Sense temporitzador</option>
           <option value="10">10 minuts</option>
@@ -234,6 +229,13 @@ footer p + p { margin-top: .5rem; }
           <option value="120">2 hores</option>
           <option value="fi">Al final del capítol</option>
         </select></label>
+    </div>
+    <div class="que">
+      <p class="sona" id="sona" hidden>Ara sona:</p>
+      <h1><a id="titol" target="_blank">Sintonitzant…</a></h1>
+      <p class="qui" id="qui"></p>
+      <div class="temps"><div class="barra"><i id="fet"></i></div><p><span id="fa"></span><span id="queden"></span></p></div>
+      <p id="avis" role="alert"></p>
     </div>
     <img id="logo" width="136" height="136" alt="" hidden>
   </section>
@@ -562,7 +564,9 @@ function comptaDorm() {
 function pintaDorm() {
   const min = Math.ceil((dormA - Date.now()) / 60000);
   const t = dorm === '0' ? 'Temporitzador per dormir' : dorm === 'fi' ? 'S’atura al final del capítol' : !dormA ? `S’aturarà al cap de ${dorm} min` : min > 1 ? `S’atura d’aquí a ${min} min` : 'S’atura d’aquí a menys d’un minut';
-  if ($('dorm-text').textContent !== t) $('dorm-text').textContent = t;
+  const q = dorm === '0' ? 'Temporitzador' : dorm === 'fi' ? 'Fi del capítol' : `${dormA ? Math.max(1, min) : dorm} min`;
+  if ($('dorm').title !== t) { $('dorm').title = t; $('dorm-tria').setAttribute('aria-label', t); }
+  if ($('dorm-queda').textContent !== q) $('dorm-queda').textContent = q;
   $('dorm').classList.toggle('on', dorm !== '0');
 }
 function adorm() { dorm = $('dorm-tria').value = '0'; para(); $('avis').textContent = 'La ràdio s’ha aturat. Bona nit.'; }
