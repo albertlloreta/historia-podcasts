@@ -329,6 +329,9 @@ function rangDe(raw) {
 const hora = t => new Date(t * 1000).toLocaleTimeString('ca-ES', { hour: '2-digit', minute: '2-digit' });
 const minuts = s => { const m = Math.max(0, Math.round(s / 60)); return m < 1 ? 'menys d’un minut' : m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60 ? m % 60 + ' min' : ''}`.trim(); };
 const paisos = new Intl.DisplayNames('ca', { type: 'region' });
+// IL i PS es mostren junts com a Palestina (igual que a la cronologia)
+const codiPais = c => (c === 'IL' ? 'PS' : c);
+const nomPais = c => (codiPais(c) === 'PS' ? 'Palestina' : paisos.of(c));
 // Enllaç a la cronologia amb el filtre posat. En una pestanya nova, perquè la ràdio no s'aturi
 const filtre = (k, v, text) => el('a', { href: `/#${new URLSearchParams({ [k]: v })}`, target: '_blank', title: 'Veure’n tots els capítols', textContent: text });
 const TEM = { pol: 'política', gue: 'guerra i conflictes', soc: 'societat', eco: 'economia i treball', rel: 'religió', art: 'art', arq: 'arquitectura i urbanisme', lit: 'literatura', mus: 'música', cie: 'ciència i tècnica', fil: 'filosofia i pensament', quo: 'vida quotidiana', arqu: 'arqueologia', exp: 'exploracions i viatges', gen: 'dones i gènere', cul: 'cultura popular i mitjans', esp: 'esport', his: 'historiografia i memòria', dre: 'dret i justícia', med: 'medicina i salut', cin: 'cinema i imatge' };
@@ -479,7 +482,7 @@ function pinta(f) {
   fila('Època', [el('span', {}, filtre('epoca', f.era, EPOQUES[f.era]), ` (${fmtRang(f.rang)})`)]);
   // L'àrea surt de radio-graella.mjs, que ja canvia l'estat pel territori quan toca
   const zona = [...noms('lloc'), ...(f.territoris || []), ...(f.pc ? [filtre('cat', 1, 'Països Catalans')] : [])], lloc = f.noms.find(n => n[0] === 'lloc')?.[1];
-  const llocs = f.paisos.map(c => [c, paisos.of(c)]).filter(p => p[1] !== lloc).map(([c, n]) => filtre('pais', c, n));
+  const llocs = [...new Set(f.paisos.map(codiPais))].map(c => [c, nomPais(c)]).filter(p => p[1] !== lloc).map(([c, n]) => filtre('pais', c, n));
   zona.push(...(llocs.length <= 4 ? llocs : []));
   if (!zona.length) zona.push(...(f.regions || []).map(r => filtre('regio', r, REG[r])));
   $('zona').replaceChildren(...enLlista(zona));

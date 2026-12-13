@@ -857,7 +857,7 @@ function matchTag(ep, tag) {
     case 'pers':  return (ep.personatges || []).some(p => p.nom === tag.v);
     case 'esdev': return (ep.esdeveniments || []).some(p => p.nom === tag.v);
     case 'civ':   return (ep.civilitzacions || []).includes(tag.v);
-    case 'pais':  return (ep.paisos || []).includes(tag.v);
+    case 'pais':  return (ep.paisos || []).some(c => codiPais(c) === codiPais(tag.v));
     case 'epoca': return ep._era === tag.v;
   }
   return true;
@@ -881,10 +881,14 @@ function fillFilters() {
     .sort((a, b) => b.count - a.count));  // de més a menys programes
 }
 
+// Les dades porten codis ISO, però IL i PS es mostren i es filtren junts com a Palestina
+const codiPais = c => (c === 'IL' ? 'PS' : c);
+const nomPais = c => (codiPais(c) === 'PS' ? 'Palestina' : new Intl.DisplayNames('ca', { type: 'region' }).of(c));
+
 function setTag(tag) {
   currentTag = tag;
   const names = { lloc: 'Lloc', pers: 'Personatge', esdev: 'Esdeveniment', civ: 'Poble', pais: 'País', epoca: 'Època' };
-  const valor = t => (t.k === 'epoca' ? ERA_META[t.v].label : t.k === 'pais' ? new Intl.DisplayNames('ca', { type: 'region' }).of(t.v) : t.v);
+  const valor = t => (t.k === 'epoca' ? ERA_META[t.v].label : t.k === 'pais' ? nomPais(t.v) : t.v);
   document.getElementById('f-pill').hidden = !tag;
   document.getElementById('pill-row').hidden = !tag;
   document.getElementById('f-pill-txt').textContent = tag ? `${names[tag.k]}: ${valor(tag)}` : '';
