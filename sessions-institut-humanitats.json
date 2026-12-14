@@ -16777,5 +16777,25 @@
     "segles": [20, 21],
     "personatges": [{"nom": "Federico García Lorca", "qid": "Q41408"}],
     "tipus": "cul"
+  },
+  {
+    "podcast": "institut-humanitats",
+    "num": null,
+    "nid": 176437182,
+    "format": "audio",
+    "titol": "La religió de l’altre",
+    "curs": "Alteritats en l'art",
+    "ponents": ["José A. Ortiz"],
+    "data_sessio": "2024-10-03",
+    "data_historica": "1500-1700",
+    "descripcio": "Quan algú pensa diferent de nosaltres ja esdevé l’altre. Els segles XVI i XVII són un període marcat per les reformes religioses. La representació visual de la diferència religiosa la trobem en l’art de les doctrines majoritàries: com caricaturitzaven els protestants als catòlics? Com mostraven els cristians als jueus? En aquesta sessió en descobrirem alguns exemples.",
+    "enllac": "https://www.ivoox.com/art-religio-l-altre-jose-a-ortiz-audios-mp3_rf_176437182_1.html",
+    "ivoox": "176437182",
+    "tematiques": ["art", "rel"],
+    "regions": ["EUS", "EUO", "EUC"],
+    "periodes": ["moderna"],
+    "segles": [15, 17],
+    "esdeveniments": [{"nom": "Reforma protestant", "qid": "Q12562"}],
+    "tipus": "cul"
   }
 ]

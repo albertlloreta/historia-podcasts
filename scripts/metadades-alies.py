@@ -11,7 +11,7 @@ import glob, json, os, time, unicodedata, urllib.parse, urllib.request
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = f'{D}/metadades/wikidata-alies-cache.json'
 API = 'https://www.wikidata.org/w/api.php'
-UA = {'User-Agent': 'historia.allr.cat alies (albert.lloreta@gmail.com)'}
+UA = {'User-Agent': 'historia.allr.cat alies (https://historia.allr.cat)'}
 LLENGUES = ['ca', 'es', 'en', 'fr', 'it']
 VINCLES = ['P1365', 'P1366', 'P460']
 MAX = 15

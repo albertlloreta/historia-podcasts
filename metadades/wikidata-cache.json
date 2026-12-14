@@ -14055,9 +14055,9 @@
 "desc": "periodista i polític català"
 },
 "pers|Comte Arnau": {
-"qid": "Q75362109",
-"label": "Comte Arnaud le Begue de Germiny",
-"desc": "(born 1962)"
+"qid": "Q2990975",
+"label": "Comte l'Arnau",
+"desc": "personatge de la mitologia catalana"
 },
 "pers|Comte d'Espanya": {
 "qid": "Q3438691",
@@ -15306,5 +15306,83 @@
 "qid": "Q7742",
 "label": "Lluís XIV de França",
 "desc": "rei de França de 1643 a 1715"
+},
+"esdev|Atac a Pearl Harbor": {
+"qid": "Q52418",
+"label": "atac a Pearl Harbor",
+"desc": "(1941) atac sorpresa del Japó contra els EUA"
+},
+"esdev|Rebel·lió de Münster": {
+"qid": "Q691882",
+"label": "Revolta de Münster",
+"desc": "Anabaptist rebellion"
+},
+"esdev|Rebel·lió de les Alpujarres": {
+"qid": "Q685757",
+"label": "Rebel·lió de les Alpujarras",
+"desc": "1568–1571 rebellion of the Moriscos of the Kingdom of Granada"
+},
+"lloc|Frísia": {
+"qid": "Q770",
+"label": "Província de Frísia",
+"desc": "província dels Països Baixos",
+"lat": 53.2014,
+"lon": 5.8
+},
+"lloc|Münster": {
+"qid": "Q2742",
+"label": "Münster",
+"desc": "ciudad de Renania del Norte-Westfalia (Alemania)",
+"lat": 51.9625,
+"lon": 7.6256
+},
+"lloc|Vall Fosca": {
+"qid": "Q3572783",
+"label": "Vall Fosca",
+"desc": "vall del Pallars Jussà",
+"lat": 42.4239,
+"lon": 0.9833
+},
+"pers|Arthur Evans": {
+"qid": "Q188929",
+"label": "Arthur Evans",
+"desc": "arqueólogo británico"
+},
+"pers|Francisco Jiménez de Cisneros": {
+"qid": "Q342392",
+"label": "Gonzalo Jiménez de Cisneros",
+"desc": "Religiós castellà"
+},
+"pers|Jan van Leiden": {
+"qid": "Q560443",
+"label": "Juan de Leiden",
+"desc": "líder anabaptista, rey de Munster (1509-1536)"
+},
+"pers|Lluís Pasqual": {
+"qid": "Q3753135",
+"label": "Lluís Pasqual i Sánchez",
+"desc": "director de teatre català"
+},
+"pers|Micaela Bastidas": {
+"qid": "Q3826495",
+"label": "Micaela Bastidas",
+"desc": "precursora de la independencia del Perú"
+},
+"pers|Túpac Amaru II": {
+"qid": "Q315937",
+"label": "Túpac Amaru II",
+"desc": "líder mestizo de la revolución en contra de la corona española en el Perú"
+},
+"pers|Túpac Katari": {
+"qid": "Q468810",
+"label": "Túpac Katari",
+"desc": "polític"
+},
+"lloc|Gombrèn": {
+"qid": "Q12251",
+"label": "Gombrèn",
+"desc": "municipi de Catalunya",
+"lat": 42.2497,
+"lon": 2.0919
 }
 }

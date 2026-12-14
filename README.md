@@ -8,13 +8,13 @@ Episodis de podcasts d'història en català endreçats en ordre cronològic. Dis
 
 [A les Portes de Troia](https://www.portesdetroia.cat) és un podcast d'història en català, emès des de Ràdio Castellar i distribuït per La Xarxa. Des del 2013, Alberto Reche, Sergio Rodríguez i Albert Abril expliquen el passat en present: batalles, revolucions, personatges i civilitzacions.
 
-`episodis-portes-de-troia.json` (producció) conté 555 episodis (ep. 1–557; títols i àudios verificats amb l'àudio, octubre 2026) amb títol, data/període històric, descripció i enllaç (portesdetroia.cat per ep. 68–548, iVoox per ep. 1–67 i 549+). **100% complet**: cap camp buit.
+`episodis-portes-de-troia.json` (producció) conté 564 episodis (ep. 1–566; títols i àudios verificats amb l'àudio, octubre 2026) amb títol, data/període històric, descripció i enllaç (portesdetroia.cat per ep. 68–548, iVoox per ep. 1–67 i 549+). **100% complet**: cap camp buit.
 
 ### En Guàrdia
 
 [En Guàrdia](https://www.3cat.cat/3cat/en-guardia/) és el programa d'història de Catalunya Ràdio, dirigit i presentat per Enric Calpena, amb l'historiador Josep Maria Solé i Sabaté.
 
-`episodis-en-guardia.json` conté 1323 episodis (sense promocions ni reemissions duplicades), gairebé tots amb descripció i any històric assignat. Uns 300 episodis antics no tenen la sinopsi original disponible enlloc (ni a 3cat.cat ni a iVoox ni a Wayback Machine); se'ls ha escrit una nota factual breu i un any a partir del títol. Només 16 episodis (temes massa genèrics: "La sardana", "Eurovisió"...) queden sense any assignat, i 2 sense cap descripció.
+`episodis-en-guardia.json` conté 1331 episodis (sense promocions ni reemissions duplicades), gairebé tots amb descripció i any històric assignat. Uns 300 episodis antics no tenen la sinopsi original disponible enlloc (ni a 3cat.cat ni a iVoox ni a Wayback Machine); se'ls ha escrit una nota factual breu i un any a partir del títol. Només 16 episodis (temes massa genèrics: "La sardana", "Eurovisió"...) queden sense any assignat, i 2 sense cap descripció.
 
 **Actualitzar amb episodis nous**: `python3 scripts/sync-en-guardia.py --write` — llegeix el feed RSS del podcast, detecta els episodis nous i en resol l'enllaç via el cercador de 3cat.cat. Cal assignar manualment `data_historica` als episodis nous (llegint la descripció) abans de desplegar.
 
@@ -36,7 +36,7 @@ L'arxiu només té HTTP: els MP3 es serveixen per `functions/ateneu/[file].js` (
 
 No és un podcast: són les sessions en vídeo i àudio de l'[arxiu de l'Institut d'Humanitats de Barcelona](https://www.instituthumanitats.org/ca/arxiu), filtrades per les temàtiques arquitectura, art, cinema i audiovisuals, ciutat i espai públic, ciència, filosofia, història, literatura, música, política i religió.
 
-`sessions-institut-humanitats.json` conté 802 sessions (407 vídeos, 395 àudios; 375 amb àudio reproduïble) amb títol, curs, ponents, data de la sessió, sinopsi del curs (escurçada) i enllaç a la fitxa de l'IH. Les 3 sessions publicades en tots dos formats només hi són en vídeo. El camp `data_historica` l'ha assignat Claude a partir del títol de cada sessió (el tema que tracta, no quan es va fer); 72 queden com a `Variable`.
+`sessions-institut-humanitats.json` conté 803 sessions (407 vídeos, 396 àudios; 376 amb àudio reproduïble) amb títol, curs, ponents, data de la sessió, sinopsi del curs (escurçada) i enllaç a la fitxa de l'IH. Les 3 sessions publicades en tots dos formats només hi són en vídeo. El camp `data_historica` l'ha assignat Claude a partir del títol de cada sessió (el tema que tracta, no quan es va fer); 72 queden com a `Variable`.
 
 **Regenerar**: `python3 scripts/ih-llista.py "<URL de l'arxiu filtrat>" llista.json` (68 pàgines; l'IH limita les peticions, l'script fa pauses i reintents) i `python3 scripts/ih-cursos.py llista.json cursos.json` per a les sinopsis. Les dates s'han d'assignar a mà abans de desplegar.
 

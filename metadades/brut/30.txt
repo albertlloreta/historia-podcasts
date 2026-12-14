@@ -1,0 +1,18 @@
+pdt:555|gue;pol|IT|EUS;EUO|-|0|-|-|romans|pro|Adrià Hernando|
+pdt:556|arqu;his|GR;GB|EUS|Cnossos|0|Arthur Evans|-|minoics|bio|-|
+pdt:557|gue;pol|JP;RU;CN|AO;EUE|Port Arthur|0|Nicolau II de Rússia|Guerra russojaponesa|-|con|-|
+pdt:558|arqu;soc|GR|EUS|Cnossos|0|Arthur Evans|-|minoics|lloc|-|
+pdt:559|rel;pol;gue|DE|EUC|Münster|0|Jan van Leiden|Rebel·lió de Münster|-|con|-|
+pdt:560|rel;gue;soc|ES|EUS|Granada|0|Francisco Jiménez de Cisneros;Felip II|Rebel·lió de les Alpujarres|moriscos|con|Ismael Smaq Molina|
+pdt:561|cul;lit|ES|EUS|Gombrèn|1|Comte Arnau|-|-|cul|-|
+pdt:562|pol;soc;dre|NL;DE|EUO;EUC|Frísia|0|-|-|frisons|pro|-|
+pdt:563|gue;pol;soc|PE;BO|AL|Cusco|0|Túpac Amaru II;Micaela Bastidas;Túpac Katari|-|quítxues|con|Ismael Smaq Molina|
+eg:1323|cul;soc|ES|EUS|Barcelona|1|Lluís Pasqual|-|-|cul|Guillem-Jordi Graells|
+eg:1324|dre;pol|ES|EUS|Formentera|1|-|Franquisme|-|lloc|Antoni Ferrer Abárzuza|
+eg:1325|eco;cie;soc|ES|EUS|Vall Fosca|1|-|-|-|pro|Martí Boneta i Carrera|
+eg:1326|cul;pol;his|ES|EUS|València|1|-|-|-|pro|Josep Daniel Climent Martínez|
+eg:1327|gue;pol|ES|EUS|Mallorca|1|-|-|-|pro|Plàcid Pérez i Pastor|
+eg:1328|gue;pol|US;JP|OC;AO;AN|Pearl Harbor|0|-|Atac a Pearl Harbor;Segona Guerra Mundial|-|con|Pere Cardona|
+eg:1329|gen;med;cie|ES|EUS|Barcelona|1|-|-|-|pro|Sara Fajula Colom|
+eg:1330|pol|ES|EUS|Barcelona|1|Felip III|-|-|pro|Jaume Dantí Riu|
+ih:802|art;rel|-|EUS;EUO;EUC|-|0|-|Reforma protestant|-|cul|-|
