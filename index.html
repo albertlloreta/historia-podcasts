@@ -132,10 +132,9 @@ a { color: inherit; }
 .tira b { font: 400 .95rem/1.3 'DM Serif sencera', Georgia, serif; }
 .tira-radio:hover { background-image: linear-gradient(rgba(255,255,255,.07), rgba(255,255,255,.07)); }
 .tira-lema { margin-left: .6rem; opacity: .85; }
-.tira-oients { margin-left: auto; font-size: .78rem; opacity: .75; }
 .tira-glitch { display: inline-block; font-weight: 600; padding: .15em 0; filter: url(#glitch); }
 @media (max-width: 800px) { .tira-lema { display: none; } }
-@media (max-width: 520px) { .tira-oients { display: none; } .tira b { font-size: .86rem; } .tira-lang { padding: .15rem .55rem; font-size: .74rem; } }
+@media (max-width: 520px) { .tira b { font-size: .86rem; } .tira-lang { padding: .15rem .55rem; font-size: .74rem; } }
 .tira-radio { overflow: hidden; }
 
 /* ── Capçalera: il·lustració a sang (Préaulx) ── */
@@ -435,8 +434,7 @@ a { color: inherit; }
 <div class="tira" id="tira"><span class="wrap tira-in"><a class="tira-radio" href="/radio/" target="_blank">
   <span class="tira-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
   <span class="tira-nom"><span class="tira-glitch">La ràdio d’</span><b>historia.allr.cat</b></span>
-  <span class="tira-lema">Ràdio digital 24/7 que emet capítols d’història en català.</span>
-  <span class="tira-oients" id="tira-oients"></span></a>
+  <span class="tira-lema">Ràdio digital 24/7 que emet capítols d’història en català.</span></a>
   <a class="tira-lang" href="https://history.allr.cat/" hreflang="en"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>Versió en anglès</a>
 </span></div>
 <header class="hero">
@@ -1660,18 +1658,6 @@ init();
 /* ── Tira de la ràdio ── */
 (() => {
   const tira = document.getElementById('tira');
-  // Quanta gent escolta: es demana cada mig minut
-  const OIENTS = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `http://${location.hostname}:8791/n` : 'https://radio-oients.albert-lloreta.workers.dev/n';
-  async function compta() {
-    if (document.hidden) return;
-    try {
-      const { n } = await (await fetch(OIENTS)).json();
-      document.getElementById('tira-oients').textContent = n < 1 ? 'Ara no escolta ningú' : n === 1 ? 'Una persona escoltant' : `${n.toLocaleString('ca-ES')} persones escoltant`;
-    } catch {}
-  }
-  compta(); setInterval(compta, 30000);
-  document.addEventListener('visibilitychange', compta);
-
   const [soroll, desp, vermell, blau] = ['g-soroll', 'g-desp', 'g-vermell', 'g-blau'].map(id => document.getElementById(id));
   const posa = (llavor, freq, força, color) => { soroll.setAttribute('seed', llavor); soroll.setAttribute('baseFrequency', `0.002 ${freq}`); desp.setAttribute('scale', força); vermell.setAttribute('dx', -color); blau.setAttribute('dx', color); };
   let rellotge = 0;
