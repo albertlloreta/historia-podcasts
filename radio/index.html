@@ -193,6 +193,13 @@ footer p + p { margin-top: .5rem; }
   #xifres { font-size: 1.2rem; }
 }
 </style>
+<script>
+// Visites en directe: avisa de quina part de la web es mira. Què recull i què no: avis-legal.html
+{
+  const VISITES = 'https://visites.albert-lloreta.workers.dev', s = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `http://${location.hostname}:8792` : VISITES;
+  if (s) { const e = document.createElement('script'); e.src = s + '/v.js'; e.dataset.web = 'historia'; document.head.append(e); }
+}
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="glitch" x="-15%" y="-10%" width="130%" height="120%" color-interpolation-filters="sRGB">
@@ -602,6 +609,7 @@ function boto() {
   $('icona').setAttribute('d', sonant ? 'M6 6h12v12H6z' : 'M7 4.5v15l13-7.5z');
   $('play').setAttribute('aria-label', sonant ? 'Atura la ràdio' : 'Escolta la ràdio');
   if ('mediaSession' in navigator) navigator.mediaSession.playbackState = sonant ? 'playing' : 'paused';
+  dispatchEvent(new CustomEvent('visita', { detail: { escolta: sonant || null } }));
 }
 $('play').onclick = () => (sonant ? para() : posa());
 audio.addEventListener('playing', () => { $('play').removeAttribute('aria-busy'); $('avis').textContent = ''; reintents = 0; });

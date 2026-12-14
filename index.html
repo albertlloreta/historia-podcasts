@@ -406,6 +406,13 @@ a { color: inherit; }
   .p-btn svg.p-skip { width: 2.05rem; height: 2.05rem; }
 }
 </style>
+<script>
+// Visites en directe: avisa de quina part de la web es mira. Què recull i què no: avis-legal.html
+{
+  const VISITES = 'https://visites.albert-lloreta.workers.dev', s = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? `http://${location.hostname}:8792` : VISITES;
+  if (s) { const e = document.createElement('script'); e.src = s + '/v.js'; e.dataset.web = 'historia'; document.head.append(e); }
+}
+</script>
 </head>
 <body>
 
@@ -1450,6 +1457,7 @@ function syncState() {
   $('p-toggle').innerHTML = playing ? ICON_PAUSE : ICON_PLAY;
   $('p-toggle').setAttribute('aria-label', playing ? 'Pausa' : 'Reprodueix');
   if (cur !== null) markRow(cur, true);
+  dispatchEvent(new CustomEvent('visita', { detail: { escolta: playing && cur !== null ? rows[cur].ep.titol : null } }));
 }
 
 function savePos() {
