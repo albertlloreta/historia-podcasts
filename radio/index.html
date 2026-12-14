@@ -56,6 +56,10 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Senyal mal sintonitzat: les línies del text desplaçades de costat. Està quiet; només salta en tocar-lo o en engegar la ràdio */
 #ones { display: inline-block; white-space: nowrap; padding: .15em 0; filter: url(#glitch); }
 .lema { flex: 0 0 100%; font-size: .95rem; line-height: 1.4; text-wrap: balance; }
+.idioma { flex: 0 0 100%; display: flex; justify-content: flex-end; margin-bottom: -.2rem; }
+.idioma span { display: inline-flex; align-items: center; gap: .35rem; padding: .2rem .7rem; border-radius: 999px; background: rgba(255,255,255,.16); color: #fff; font-size: .8rem; text-decoration: none; }
+.idioma:hover span { background: rgba(255,255,255,.28); }
+.idioma { text-decoration: none; }
 .nom a { text-decoration: none; }
 .nom a:hover { text-decoration: underline; }
 #oients { white-space: nowrap; font-size: 1.05rem; text-align: right; font-variant-numeric: tabular-nums; min-height: 1.55em; }
@@ -159,6 +163,8 @@ footer p + p { margin-top: .5rem; }
   .cap { flex-direction: column; flex-wrap: nowrap; gap: .25rem; padding-top: 1.1rem; }
   .nom { font-size: 1.4rem; white-space: nowrap; }
   .lema { display: none; }
+  .idioma { position: absolute; right: 1.35rem; top: .45rem; width: auto; }
+  .cap { padding-top: 1.6rem; }
   #oients { font-size: .92rem; overflow: hidden; text-overflow: ellipsis; }
   /* La regla dels anys no hi cap bé: en queda la data, en text */
   .dial { order: 1; height: auto; margin-top: auto; padding: 5rem 1.35rem 0; }
@@ -213,6 +219,7 @@ footer p + p { margin-top: .5rem; }
 <div class="escena">
   <div class="fons" id="fons" aria-hidden="true"></div>
   <header class="cap wrap">
+    <a class="idioma" href="https://history.allr.cat/radio/" hreflang="en"><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>Versió en anglès</span></a>
     <p class="nom"><span id="ones">La ràdio d’</span><a href="/" target="_blank" title="Tots els capítols, en ordre cronològic">historia.allr.cat</a></p>
     <p id="oients" role="status"></p>
     <p class="lema">Ràdio digital 24/7 que emet capítols d’història en català.</p>
@@ -269,6 +276,7 @@ footer p + p { margin-top: .5rem; }
   <p id="xifres" hidden></p>
   <p>Aquesta és una ràdio digital vint-i-quatre hores que emet capítols de diversos pòdcasts i conferències d’història en català. Tots els capítols es reprodueixen des dels servidors de cada projecte: aquesta pàgina només n’és una visualització addicional.</p>
   <p><a href="/" target="_blank">Tots els capítols, en ordre cronològic</a>. <a href="/avis-legal.html" target="_blank">Avís legal i privadesa</a>.</p>
+  <p>Un projecte d’<a href="https://allr.cat" target="_blank" rel="noopener">Albert Lloreta</a>, en català i en anglès. En anglès: <a href="https://history.allr.cat/radio/" lang="en">Radio history.allr.cat</a> i <a href="https://history.allr.cat/" lang="en">History in Podcasts</a>.</p>
 </div></footer>
 <audio id="audio" preload="none"></audio>
 

@@ -7,6 +7,8 @@
 <title>Història en pòdcasts · allr.cat</title>
 <meta name="description" content="Gairebé 4.000 capítols de pòdcasts i conferències d'història en català (A les Portes de Troia, En Guàrdia, Sons de l'edat mitjana, Institut d'Humanitats, Ateneu Barcelonès) endreçats en ordre cronològic.">
 <link rel="canonical" href="https://historia.allr.cat/">
+<link rel="alternate" hreflang="ca" href="https://historia.allr.cat/">
+<link rel="alternate" hreflang="en" href="https://history.allr.cat/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://historia.allr.cat/">
 <meta property="og:site_name" content="allr.cat">
@@ -119,16 +121,22 @@ a { color: inherit; }
 /* ── Tira de la ràdio: una línia prima amb el nom i quanta gent escolta ── */
 .tira { display: block; background: #002b36; color: #fdf6e3; text-decoration: none; font-size: .82rem; line-height: 1.3; }
 @media (prefers-color-scheme: dark) { .tira { background: #24232c; color: #fadac3; } }
-.tira:focus-visible { outline-offset: -3px; }
+.tira a { color: inherit; text-decoration: none; }
+.tira a:focus-visible { outline-offset: -3px; }
+.tira-radio { flex: 1; min-width: 0; display: flex; align-items: center; gap: .5rem; min-height: 34px; }
+.tira-lang { flex: none; display: inline-flex; align-items: center; gap: .35rem; margin-left: .5rem; padding: .2rem .7rem; border-radius: 999px; background: rgba(255,255,255,.16); font-size: .78rem; }
+.tira-lang:hover { background: rgba(255,255,255,.28); }
 .tira-in { display: flex; align-items: center; gap: .5rem; min-height: 34px; white-space: nowrap; }
 .tira-play { flex: none; display: grid; color: #f0644d; }
 .tira-play svg { width: 14px; height: 14px; }
 .tira b { font: 400 .95rem/1.3 'DM Serif sencera', Georgia, serif; }
-.tira:hover { background-image: linear-gradient(rgba(255,255,255,.07), rgba(255,255,255,.07)); }
+.tira-radio:hover { background-image: linear-gradient(rgba(255,255,255,.07), rgba(255,255,255,.07)); }
 .tira-lema { margin-left: .6rem; opacity: .85; }
 .tira-oients { margin-left: auto; font-size: .78rem; opacity: .75; }
 .tira-glitch { display: inline-block; font-weight: 600; padding: .15em 0; filter: url(#glitch); }
 @media (max-width: 800px) { .tira-lema { display: none; } }
+@media (max-width: 520px) { .tira-oients { display: none; } .tira b { font-size: .86rem; } .tira-lang { padding: .15rem .55rem; font-size: .74rem; } }
+.tira-radio { overflow: hidden; }
 
 /* ── Capçalera: il·lustració a sang (Préaulx) ── */
 .hero {
@@ -424,12 +432,13 @@ a { color: inherit; }
   <feOffset id="g-blau" in="t" dx="1.2" result="b"/><feFlood flood-color="#22c7d6"/><feComposite in2="b" operator="in" result="c"/>
   <feMerge><feMergeNode in="v"/><feMergeNode in="c"/><feMergeNode in="t"/></feMerge>
 </filter></svg>
-<a class="tira" id="tira" href="/radio/" target="_blank"><span class="wrap tira-in">
+<div class="tira" id="tira"><span class="wrap tira-in"><a class="tira-radio" href="/radio/" target="_blank">
   <span class="tira-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
   <span class="tira-nom"><span class="tira-glitch">La ràdio d’</span><b>historia.allr.cat</b></span>
   <span class="tira-lema">Ràdio digital 24/7 que emet capítols d’història en català.</span>
-  <span class="tira-oients" id="tira-oients"></span>
-</span></a>
+  <span class="tira-oients" id="tira-oients"></span></a>
+  <a class="tira-lang" href="https://history.allr.cat/" hreflang="en"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>Versió en anglès</a>
+</span></div>
 <header class="hero">
   <div class="wrap hero-in">
     <a class="title-link" href="/" title="Inici"><h1 class="page-title" id="page-title" aria-label="Història en pòdcasts">Història en pòdcasts</h1></a>
@@ -484,7 +493,8 @@ a { color: inherit; }
     <li><a href="https://www.instituthumanitats.org/ca/arxiu" target="_blank" rel="noopener">Institut d'Humanitats de Barcelona</a> (<span data-count="institut-humanitats"></span> capítols)</li>
     <li><a href="http://arxiudigital.ateneubcn.cat/" target="_blank" rel="noopener">Arxiu de la Paraula de l'Ateneu Barcelonès</a> (<span data-count="ateneu"></span> conferències, CC BY-NC-ND)</li>
   </ul>
-  <p class="credit foot-credit">Vibecoded amb carinyo per <a href="https://allr.cat" target="_blank" rel="noopener">Albert Lloreta</a> · <a href="https://github.com/albertlloreta/historia-podcasts" target="_blank" rel="noopener">Codi obert a GitHub</a> · <a href="/avis-legal">Avís legal i privadesa</a></p>
+  <p class="credit foot-credit">Un projecte d’<a href="https://allr.cat" target="_blank" rel="noopener">Albert Lloreta</a>, en català i en anglès: <a href="https://history.allr.cat" lang="en">History in Podcasts</a> (history.allr.cat) recull pòdcasts i conferències d’història en anglès, amb <a href="https://history.allr.cat/radio/" lang="en">ràdio pròpia</a>.</p>
+  <p class="credit foot-credit">Vibecoded amb carinyo · <a href="https://allr.cat" target="_blank" rel="noopener">allr.cat</a> · <a href="https://github.com/albertlloreta/historia-podcasts" target="_blank" rel="noopener">Codi obert a GitHub</a> · <a href="/avis-legal">Avís legal i privadesa</a></p>
 </footer>
 
 <div class="player" id="player" hidden>
