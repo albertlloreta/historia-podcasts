@@ -1,100 +1,100 @@
-ih:701|lit|FR|EUO|París|0|Marcel Proust|-|-|cul|-|
-ih:702|lit;mus;gen|AT|EUC|Viena|0|Elfriede Jelinek|-|-|cul|-|
-ih:703|lit|GB;US|EUO;AN|Londres|0|T. S. Eliot|-|-|cul|-|
-ih:704|lit;mus|DE|EUC|-|0|Thomas Mann|-|-|cul|-|
-ih:705|cul;pol;gen|-|GLO|-|0|Emma Goldman|-|-|cul|-|
-ih:706|fil;lit|FR|EUO|París|0|Jean-Paul Sartre;Albert Camus|Existencialisme|-|cul|-|
-ih:707|art;gen|IT|EUS|Roma|0|Artemisia Gentileschi|-|-|cul|-|
-ih:708|lit|FR|EUO|París|0|Marcel Proust|-|-|cul|-|
-ih:709|lit;soc|ES|EUS|Barcelona|1|Juan Marsé|-|immigrants|cul|-|
-ih:710|fil;pol|DE;US|EUC;AN|-|0|Hannah Arendt|-|-|cul|-|
-ih:711|lit;gen;mus|FR;ES;US|EUO;EUS;AN|-|0|Prosper Mérimée;Vladimir Nabokov|-|-|cul|-|
-ih:712|soc;eco|ES|EUS|Barcelona|1|-|-|-|cul|-|
-ih:713|cie;med;art|ES|EUS|Madrid|0|Santiago Ramón y Cajal|-|-|bio|-|
-ih:714|lit|IE;FR|EUO|París|0|Samuel Beckett|-|-|cul|-|
-ih:715|lit|ES|EUS|Barcelona|1|-|-|-|cul|-|
-ih:716|lit;soc;med|ES|EUS|Barcelona|1|-|Pandèmia de COVID-19|-|cul|-|
-ih:717|cie;med|-|GLO|-|0|-|-|-|cul|-|
-ih:718|lit|ES|EUS|Barcelona|1|Carles Riba;J. V. Foix|Franquisme|-|cul|-|
+ih:700|lit|FR|EUO|París|0|Marcel Proust|-|-|cul|-|
+ih:701|lit;mus;gen|AT|EUC|Viena|0|Elfriede Jelinek|-|-|cul|-|
+ih:702|lit|GB;US|EUO;AN|Londres|0|T. S. Eliot|-|-|cul|-|
+ih:703|lit;mus|DE|EUC|-|0|Thomas Mann|-|-|cul|-|
+ih:704|cul;pol;gen|-|GLO|-|0|Emma Goldman|-|-|cul|-|
+ih:705|fil;lit|FR|EUO|París|0|Jean-Paul Sartre;Albert Camus|Existencialisme|-|cul|-|
+ih:706|art;gen|IT|EUS|Roma|0|Artemisia Gentileschi|-|-|cul|-|
+ih:707|lit|FR|EUO|París|0|Marcel Proust|-|-|cul|-|
+ih:708|lit;soc|ES|EUS|Barcelona|1|Juan Marsé|-|immigrants|cul|-|
+ih:709|fil;pol|DE;US|EUC;AN|-|0|Hannah Arendt|-|-|cul|-|
+ih:710|lit;gen;mus|FR;ES;US|EUO;EUS;AN|-|0|Prosper Mérimée;Vladimir Nabokov|-|-|cul|-|
+ih:711|soc;eco|ES|EUS|Barcelona|1|-|-|-|cul|-|
+ih:712|cie;med;art|ES|EUS|Madrid|0|Santiago Ramón y Cajal|-|-|bio|-|
+ih:713|lit|IE;FR|EUO|París|0|Samuel Beckett|-|-|cul|-|
+ih:714|lit|ES|EUS|Barcelona|1|-|-|-|cul|-|
+ih:715|lit;soc;med|ES|EUS|Barcelona|1|-|Pandèmia de COVID-19|-|cul|-|
+ih:716|cie;med|-|GLO|-|0|-|-|-|cul|-|
+ih:717|lit|ES|EUS|Barcelona|1|Carles Riba;J. V. Foix|Franquisme|-|cul|-|
+ih:718|cie;med|-|GLO|-|0|-|-|-|cul|-|
 ih:719|cie;med|-|GLO|-|0|-|-|-|cul|-|
-ih:720|cie;med|-|GLO|-|0|-|-|-|cul|-|
-ih:721|art;cie|-|GLO|-|0|-|-|-|cul|-|
-ih:722|mus;pol|RU|EUE|Moscou|0|Dmitri Xostakóvitx;Ióssif Stalin|-|-|cul|-|
-ih:723|cul;pol|-|GLO|-|0|-|-|-|cul|-|
-ih:724|art;his|-|GLO|-|0|-|-|-|cul|-|
-ih:725|lit|UA;AT;FR|EUE;EUC;EUO|Brody|0|Joseph Roth|-|jueus|cul|-|
-ih:726|arq|FI|EUN|-|0|Alvar Aalto|-|-|cul|-|
-ih:727|art|-|GLO|-|0|-|-|-|cul|-|
-ih:728|lit;rel|FR;AT|EUO;EUC|París|0|Joseph Roth|-|-|cul|-|
-ih:729|lit;pol|GB|EUO|-|0|George Orwell|-|-|cul|-|
-ih:730|mus|PL;HU|EUC|-|0|Witold Lutosławski;György Ligeti|-|-|cul|-|
-ih:731|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
-ih:732|lit|RO;FR;DE|EUE;EUO;EUC|-|0|Paul Celan|Holocaust|-|cul|-|
-ih:733|dre;fil;pol|GB|EUO|-|0|John Stuart Mill|-|-|cul|-|
-ih:734|art|GB|EUO|Londres|0|Francis Bacon;Lucian Freud|-|-|cul|-|
-ih:735|dre;rel|-|GLO|-|0|-|-|-|cul|-|
-ih:736|cin|IT|EUS|Roma|0|Roberto Rossellini;Vittorio De Sica;Luchino Visconti|Neorealisme italià|-|cul|-|
-ih:737|cie;pol|-|GLO|-|0|-|Canvi climàtic|-|cul|-|
-ih:738|dre;cul|-|GLO|-|0|-|-|-|deb|-|
-ih:739|lit|ES|EUS|Madrid|0|Luis Martín-Santos;Juan Benet|Franquisme|-|cul|-|
-ih:740|fil;cie|-|GLO|-|0|-|Canvi climàtic|-|cul|-|
-ih:741|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
-ih:742|fil;cie|-|GLO|-|0|-|Canvi climàtic|-|cul|-|
-ih:743|lit;cul|-|-|-|0|-|-|-|cul|-|
-ih:744|lit;pol|RU|EUE|-|0|Aleksandr Soljenitsin|Gulag|-|cul|-|
-ih:745|lit|-|-|-|0|-|-|-|cul|-|
-ih:746|fil;arq|-|GLO|-|0|-|-|-|cul|-|
-ih:747|lit;cul|-|-|-|0|-|-|-|cul|-|
-ih:748|art|-|EUO;AN|-|0|-|Avantguardes|-|cul|-|
-ih:749|fil;pol;eco|GB|EUO|-|0|Mark Fisher|-|-|cul|-|
-ih:750|lit;med;gen|FR;BR;DE|EUO;AL;EUC|-|0|Jacques Lacan;Marguerite Duras;Clarice Lispector;Unica Zürn|-|-|cul|-|
-ih:751|art;med|ES;FR|EUS;EUO|Barcelona|1|Joan Miró;Jacques Lacan|-|-|cul|-|
-ih:752|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
-ih:753|fil;med|GB|EUO|-|0|Mark Fisher|-|-|cul|-|
-ih:754|cin;lit|IT|EUS|Roma|0|Pier Paolo Pasolini;Jacques Lacan|-|-|cul|-|
-ih:755|lit;cul|-|-|-|0|-|-|-|cul|-|
-ih:756|med;lit|FR|EUO|-|0|Jacques Lacan|-|-|cul|-|
-ih:757|fil;lit|-|-|-|0|-|-|-|cul|-|
-ih:758|fil;pol;eco|GB|EUO|-|0|Mark Fisher|-|-|cul|-|
-ih:759|lit;fil;med|GR;FR|EUS;EUO|Tebes|0|Antígona;Jacques Lacan|-|-|cul|-|
-ih:760|fil|FR|EUO|París|0|Simone Weil|-|-|cul|-|
-ih:761|lit|AT;CZ|EUC|Praga|0|Rainer Maria Rilke|-|-|cul|-|
-ih:762|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
-ih:763|fil;eco|FR|EUO|-|0|Simone Weil|-|-|cul|-|
-ih:764|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
-ih:765|fil;rel|FR|EUO|-|0|Simone Weil|-|-|cul|-|
-ih:766|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
-ih:767|fil;pol|FR|EUO|-|0|Simone Weil|-|-|cul|-|
-ih:768|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
-ih:769|fil;rel|FR;GB|EUO|Londres|0|Simone Weil|-|-|cul|-|
-ih:770|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
-ih:771|fil|FR|EUO|-|0|Simone Weil|-|-|cul|-|
-ih:772|lit|AT;CH|EUC|Muzot|0|Rainer Maria Rilke|-|-|cul|-|
-ih:773|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
-ih:774|lit;gen|ES|EUS|Barcelona|1|Mercè Rodoreda|-|-|cul|-|
-ih:775|art|IT|EUS|Roma|0|Caravaggio|Barroc|-|bio|-|
-ih:776|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
-ih:777|lit|ES|EUS|-|1|Mercè Rodoreda|-|-|cul|-|
-ih:778|art;gen|IT|EUS|Roma|0|Artemisia Gentileschi|Barroc|-|bio|-|
-ih:779|lit;gen|ES|EUS|Barcelona|1|Mercè Rodoreda|-|-|cul|-|
-ih:780|art|FR|EUO|Ornans|0|Gustave Courbet|Realisme|-|cul|-|
+ih:720|art;cie|-|GLO|-|0|-|-|-|cul|-|
+ih:721|mus;pol|RU|EUE|Moscou|0|Dmitri Xostakóvitx;Ióssif Stalin|-|-|cul|-|
+ih:722|cul;pol|-|GLO|-|0|-|-|-|cul|-|
+ih:723|art;his|-|GLO|-|0|-|-|-|cul|-|
+ih:724|lit|UA;AT;FR|EUE;EUC;EUO|Brody|0|Joseph Roth|-|jueus|cul|-|
+ih:725|arq|FI|EUN|-|0|Alvar Aalto|-|-|cul|-|
+ih:726|art|-|GLO|-|0|-|-|-|cul|-|
+ih:727|lit;rel|FR;AT|EUO;EUC|París|0|Joseph Roth|-|-|cul|-|
+ih:728|lit;pol|GB|EUO|-|0|George Orwell|-|-|cul|-|
+ih:729|mus|PL;HU|EUC|-|0|Witold Lutosławski;György Ligeti|-|-|cul|-|
+ih:730|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
+ih:731|lit|RO;FR;DE|EUE;EUO;EUC|-|0|Paul Celan|Holocaust|-|cul|-|
+ih:732|dre;fil;pol|GB|EUO|-|0|John Stuart Mill|-|-|cul|-|
+ih:733|art|GB|EUO|Londres|0|Francis Bacon;Lucian Freud|-|-|cul|-|
+ih:734|dre;rel|-|GLO|-|0|-|-|-|cul|-|
+ih:735|cin|IT|EUS|Roma|0|Roberto Rossellini;Vittorio De Sica;Luchino Visconti|Neorealisme italià|-|cul|-|
+ih:736|cie;pol|-|GLO|-|0|-|Canvi climàtic|-|cul|-|
+ih:737|dre;cul|-|GLO|-|0|-|-|-|deb|-|
+ih:738|lit|ES|EUS|Madrid|0|Luis Martín-Santos;Juan Benet|Franquisme|-|cul|-|
+ih:739|fil;cie|-|GLO|-|0|-|Canvi climàtic|-|cul|-|
+ih:740|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
+ih:741|fil;cie|-|GLO|-|0|-|Canvi climàtic|-|cul|-|
+ih:742|lit;cul|-|-|-|0|-|-|-|cul|-|
+ih:743|lit;pol|RU|EUE|-|0|Aleksandr Soljenitsin|Gulag|-|cul|-|
+ih:744|lit|-|-|-|0|-|-|-|cul|-|
+ih:745|fil;arq|-|GLO|-|0|-|-|-|cul|-|
+ih:746|lit;cul|-|-|-|0|-|-|-|cul|-|
+ih:747|art|-|EUO;AN|-|0|-|Avantguardes|-|cul|-|
+ih:748|fil;pol;eco|GB|EUO|-|0|Mark Fisher|-|-|cul|-|
+ih:749|lit;med;gen|FR;BR;DE|EUO;AL;EUC|-|0|Jacques Lacan;Marguerite Duras;Clarice Lispector;Unica Zürn|-|-|cul|-|
+ih:750|art;med|ES;FR|EUS;EUO|Barcelona|1|Joan Miró;Jacques Lacan|-|-|cul|-|
+ih:751|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
+ih:752|fil;med|GB|EUO|-|0|Mark Fisher|-|-|cul|-|
+ih:753|cin;lit|IT|EUS|Roma|0|Pier Paolo Pasolini;Jacques Lacan|-|-|cul|-|
+ih:754|lit;cul|-|-|-|0|-|-|-|cul|-|
+ih:755|med;lit|FR|EUO|-|0|Jacques Lacan|-|-|cul|-|
+ih:756|fil;lit|-|-|-|0|-|-|-|cul|-|
+ih:757|fil;pol;eco|GB|EUO|-|0|Mark Fisher|-|-|cul|-|
+ih:758|lit;fil;med|GR;FR|EUS;EUO|Tebes|0|Antígona;Jacques Lacan|-|-|cul|-|
+ih:759|fil|FR|EUO|París|0|Simone Weil|-|-|cul|-|
+ih:760|lit|AT;CZ|EUC|Praga|0|Rainer Maria Rilke|-|-|cul|-|
+ih:761|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
+ih:762|fil;eco|FR|EUO|-|0|Simone Weil|-|-|cul|-|
+ih:763|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
+ih:764|fil;rel|FR|EUO|-|0|Simone Weil|-|-|cul|-|
+ih:765|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
+ih:766|fil;pol|FR|EUO|-|0|Simone Weil|-|-|cul|-|
+ih:767|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
+ih:768|fil;rel|FR;GB|EUO|Londres|0|Simone Weil|-|-|cul|-|
+ih:769|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
+ih:770|fil|FR|EUO|-|0|Simone Weil|-|-|cul|-|
+ih:771|lit|AT;CH|EUC|Muzot|0|Rainer Maria Rilke|-|-|cul|-|
+ih:772|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
+ih:773|lit;gen|ES|EUS|Barcelona|1|Mercè Rodoreda|-|-|cul|-|
+ih:774|art|IT|EUS|Roma|0|Caravaggio|Barroc|-|bio|-|
+ih:775|lit|ES|EUS|-|0|Miguel de Cervantes|-|-|cul|-|
+ih:776|lit|ES|EUS|-|1|Mercè Rodoreda|-|-|cul|-|
+ih:777|art;gen|IT|EUS|Roma|0|Artemisia Gentileschi|Barroc|-|bio|-|
+ih:778|lit;gen|ES|EUS|Barcelona|1|Mercè Rodoreda|-|-|cul|-|
+ih:779|art|FR|EUO|Ornans|0|Gustave Courbet|Realisme|-|cul|-|
+ih:780|lit;pol|IT|EUS|Florència|0|Dante Alighieri|-|-|cul|-|
 ih:781|lit;pol|IT|EUS|Florència|0|Dante Alighieri|-|-|cul|-|
-ih:782|lit;pol|IT|EUS|Florència|0|Dante Alighieri|-|-|cul|-|
-ih:783|lit;gen|ES|EUS|-|1|Mercè Rodoreda|-|-|cul|-|
-ih:784|art|FR|EUO|Giverny|0|Claude Monet|Impressionisme|-|cul|-|
-ih:785|fil;gen|-|-|-|0|-|-|-|cul|-|
-ih:786|gen;soc|-|-|-|0|-|-|-|cul|-|
-ih:787|fil;rel;art|ES|EUS|-|1|-|-|-|cul|-|
-ih:788|fil;rel;lit|ES|EUS|Palma|1|Ramon Llull|-|-|cul|-|
-ih:789|lit;rel|ES|EUS|València|1|Ausiàs March;Isabel de Villena|-|-|cul|-|
-ih:790|lit|ES|EUS|Barcelona|1|Josep Carner|Noucentisme|-|cul|-|
-ih:791|mus;art|ES|EUS|Barcelona|1|Frederic Mompou;Antoni Tàpies|-|-|cul|-|
-ih:792|dre;fil;pol|-|-|-|0|-|-|-|cul|-|
-ih:793|pol|-|GLO|-|0|-|-|-|cul|-|
-ih:794|gen;soc|-|-|-|0|-|-|-|cul|-|
-ih:795|med;fil;eco|AT|EUC|-|0|Sigmund Freud;Jacques Lacan|-|-|cul|-|
-ih:796|fil;pol|FR;MQ|AL;EUO|Fort-de-France|0|Frantz Fanon;Aimé Césaire|-|afrocaribenys|cul|-|
-ih:797|fil;pol;soc|DZ|NA|Alger|0|Frantz Fanon|Guerra d'Algèria|-|cul|-|
-ih:798|fil;pol|-|EUO;NA|-|0|Frantz Fanon|-|-|cul|-|
-ih:799|fil;pol|DZ;FR|NA;EUO|-|0|Frantz Fanon;Adam Shatz|Guerra d'Algèria|-|cul|-|en
-ih:800|lit;pol|GB|EUO|Londres|0|William Shakespeare|-|-|cul|-|
+ih:782|lit;gen|ES|EUS|-|1|Mercè Rodoreda|-|-|cul|-|
+ih:783|art|FR|EUO|Giverny|0|Claude Monet|Impressionisme|-|cul|-|
+ih:784|fil;gen|-|-|-|0|-|-|-|cul|-|
+ih:785|gen;soc|-|-|-|0|-|-|-|cul|-|
+ih:786|fil;rel;art|ES|EUS|-|1|-|-|-|cul|-|
+ih:787|fil;rel;lit|ES|EUS|Palma|1|Ramon Llull|-|-|cul|-|
+ih:788|lit;rel|ES|EUS|València|1|Ausiàs March;Isabel de Villena|-|-|cul|-|
+ih:789|lit|ES|EUS|Barcelona|1|Josep Carner|Noucentisme|-|cul|-|
+ih:790|mus;art|ES|EUS|Barcelona|1|Frederic Mompou;Antoni Tàpies|-|-|cul|-|
+ih:791|dre;fil;pol|-|-|-|0|-|-|-|cul|-|
+ih:792|pol|-|GLO|-|0|-|-|-|cul|-|
+ih:793|gen;soc|-|-|-|0|-|-|-|cul|-|
+ih:794|med;fil;eco|AT|EUC|-|0|Sigmund Freud;Jacques Lacan|-|-|cul|-|
+ih:795|fil;pol|FR;MQ|AL;EUO|Fort-de-France|0|Frantz Fanon;Aimé Césaire|-|afrocaribenys|cul|-|
+ih:796|fil;pol;soc|DZ|NA|Alger|0|Frantz Fanon|Guerra d'Algèria|-|cul|-|
+ih:797|fil;pol|-|EUO;NA|-|0|Frantz Fanon|-|-|cul|-|
+ih:798|fil;pol|DZ;FR|NA;EUO|-|0|Frantz Fanon;Adam Shatz|Guerra d'Algèria|-|cul|-|en
+ih:799|lit;pol|GB|EUO|Londres|0|William Shakespeare|-|-|cul|-|

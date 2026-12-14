@@ -1,100 +1,100 @@
-ih:601|lit|CZ|EUC|Praga|0|Franz Kafka|-|-|cul|-|
-ih:602|fil;cie|-|-|-|0|-|-|-|cul|-|
-ih:603|fil;art|DE|EUC|-|0|Walter Benjamin|-|-|cul|-|
-ih:604|lit;art|FR|EUO|París|0|Honoré de Balzac|-|-|cul|-|
-ih:605|fil;pol|-|-|-|0|Sòcrates|-|-|cul|-|
-ih:606|fil;lit|DE|EUC|-|0|Walter Benjamin|-|-|cul|-|
-ih:607|fil;pol|-|-|-|0|-|-|-|cul|-|
-ih:608|fil;rel|DE|EUC|-|0|Walter Benjamin|-|-|cul|-|
-ih:609|lit;art|US;GB|AN;EUO|-|0|Henry James|-|-|cul|-|
-ih:610|fil;pol|-|-|-|0|-|-|-|cul|-|
-ih:611|lit;art|ES;MX|EUS;AL|-|0|Max Aub|-|-|cul|-|
-ih:612|fil;cie|-|GLO|-|0|-|-|-|cul|-|
-ih:613|lit;art|AT;FR|EUC;EUO|Ais de Provença|0|Peter Handke;Paul Cézanne|-|-|cul|-|
-ih:614|pol;fil|GR|EUS|Atenes|0|-|-|grecs|cul|-|
-ih:615|fil;cie|-|GLO|-|0|-|-|-|cul|-|
-ih:616|lit;art|FR|EUO|París|0|Marcel Proust|-|-|cul|-|
-ih:617|pol;fil|IT|EUS|Florència|0|-|-|-|pro|-|
-ih:618|fil;cie|-|GLO|-|0|-|-|-|cul|-|
-ih:619|pol;arq|ES;US|EUS;AN|Barcelona|1|-|-|-|cul|-|
-ih:620|lit;arq|US|AN|-|0|Rebecca Solnit|-|-|cul|-|
-ih:621|lit;art|US|AN|-|0|Kurt Vonnegut|-|-|cul|-|
-ih:622|lit;soc|ES|EUS|Barcelona|1|Francesc Candel|-|immigrants|cul|-|
-ih:623|lit;art|GB|EUO|-|0|Iris Murdoch|-|-|cul|-|
-ih:624|lit|ES|EUS|Barcelona|1|Luis Goytisolo|-|-|cul|-|
-ih:625|soc;cul|-|GLO|-|0|-|-|-|cul|-|
-ih:626|eco;fil|GB|EUO|-|0|Thomas Malthus|-|-|cul|-|
-ih:627|lit|ES|EUS|Sant Adrià de Besòs|1|Javier Pérez Andújar|-|-|cul|-|
-ih:628|eco;fil;cie|-|GLO|-|0|-|-|-|cul|-|
-ih:629|lit;pol|ES|EUS|Barcelona|1|-|-|-|cul|-|
-ih:630|eco;fil;cul|-|GLO|-|0|-|-|-|cul|-|
-ih:631|lit;art|MX|AL|-|0|Verónica Gerber Bicecci|-|-|cul|-|
-ih:632|lit|FR|EUO|-|0|Gustave Flaubert|-|-|cul|-|
-ih:633|pol;art|-|EUO;EUC|-|0|-|Primera Guerra Mundial;Segona Guerra Mundial|-|pro|-|
-ih:634|cul;med|-|GLO|-|0|-|-|-|cul|-|
-ih:635|cul;cie|-|GLO|-|0|-|-|-|cul|-|
-ih:636|lit|FR|EUO|-|0|Gustave Flaubert|-|-|cul|-|
-ih:637|lit;art|ES|EUS|Madrid|0|Federico García Lorca;Rafael Alberti|Generació del 27|-|cul|-|
-ih:638|lit|FR|EUO|París|0|Gustave Flaubert|-|-|cul|-|
-ih:639|lit;gue|PL;IT|EUC;EUS|Auschwitz|0|Primo Levi|Holocaust|jueus|cul|-|
-ih:640|fil;pol|DE|EUC|Frankfurt del Main|0|Theodor Adorno;Max Horkheimer|Escola de Frankfurt|-|cul|-|
-ih:641|lit|FR|EUO|-|0|Gustave Flaubert|-|-|cul|-|
-ih:642|cul;med;fil|-|GLO|-|0|-|-|-|cul|-|
-ih:643|lit|IT;PL;UA|EUS;EUC;EUE|Torí|0|Primo Levi|Holocaust|-|cul|-|
-ih:644|fil;lit;rel|RU|EUE|Sant Petersburg|0|Fiódor Dostoievski|-|-|cul|-|
-ih:645|fil;cul|-|GLO|-|0|-|-|-|cul|-|
-ih:646|lit;cie|IT|EUS|Torí|0|Primo Levi|-|-|cul|-|
-ih:647|arq|FR;CH|EUO|-|0|Le Corbusier|-|-|cul|-|
-ih:648|lit;fil|RU|EUE|-|0|Fiódor Dostoievski;Lev Tolstoi|-|-|cul|-|
-ih:649|lit;gue|IT|EUS|Torí|0|Primo Levi|Holocaust|-|cul|-|
-ih:650|cin|US;FR;DE|AN;EUO;EUC|-|0|Fritz Lang;Jean Renoir|-|-|cul|-|
-ih:651|lit|RU|EUE|-|0|Fiódor Dostoievski|-|-|cul|-|
-ih:652|art;fil;his|-|-|-|0|-|-|-|cul|-|
-ih:653|fil;cul|-|-|-|0|-|-|-|cul|-|
-ih:654|lit;his|IT|EUS|Torí|0|Primo Levi|Holocaust|-|cul|-|
-ih:655|mus|HU;CZ;DE|EUC|-|0|Béla Bartók;Leoš Janáček;Paul Hindemith|-|-|cul|-|
-ih:656|lit|RU|EUE|-|0|Fiódor Dostoievski|-|-|cul|-|
-ih:657|fil;his|-|-|-|0|-|-|-|cul|-|
-ih:658|pol;eco|ES|EUS|Barcelona|1|Francesc Cambó|Lliga Regionalista|-|bio|-|
-ih:659|lit|ES|EUS|Reus|1|Gabriel Ferrater|-|-|bio|-|
-ih:660|lit;pol|RU|EUE|Moscou|0|Marina Tsvetàieva;Anna Akhmàtova;Óssip Mandelxtam;Ióssif Stalin|-|-|cul|-|
-ih:661|fil;pol|DE;US|EUC;AN|-|0|Hannah Arendt|-|-|cul|-|
-ih:662|lit;art|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
-ih:663|fil;pol|DE;US;RU|EUC;AN;EUE|-|0|Hannah Arendt|Nazisme|-|cul|-|
-ih:664|lit|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
-ih:665|fil|DE|EUC|Friburg de Brisgòvia|0|Martin Heidegger|-|-|cul|-|
-ih:666|fil;pol|US|AN|-|0|Hannah Arendt|-|-|cul|-|
-ih:667|lit|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
-ih:668|art|FR;US|EUO;AN|-|0|Marcel Duchamp|Dadaisme|-|cul|-|
-ih:669|fil;dre|IL;DE|PO;EUC|Jerusalem|0|Hannah Arendt;Adolf Eichmann|Judici a Adolf Eichmann;Holocaust|-|cul|-|
-ih:670|fil;pol;soc|FR;GB|EUO|-|0|Charles Fourier;Robert Owen;Henri de Saint-Simon|Socialisme utòpic|-|cul|-|
-ih:671|art;pol|DE;AT|EUC|Munic|0|Paul Klee;Oskar Kokoschka;Ernst Ludwig Kirchner|Art degenerat;Nazisme|-|cul|-|
-ih:672|fil;lit|DE|EUC|-|0|Hannah Arendt;Gotthold Ephraim Lessing|-|-|cul|-|
-ih:673|soc;med;cul|CH;DE|EUC|Ascona|0|-|Lebensreform|-|lloc|-|
-ih:674|lit|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
-ih:675|lit;fil|DE;CH|EUC|Davos|0|Thomas Mann|-|-|cul|-|
-ih:676|fil;pol|US|AN|-|0|Hannah Arendt|-|-|cul|-|
-ih:677|soc;cul|-|EUO;EUC|-|0|-|-|-|pro|-|
-ih:678|soc;cul|US|AN;EUO|-|0|-|Contracultura|-|pro|-|
-ih:679|lit|AT;DE;CZ|EUC|-|0|Rainer Maria Rilke|-|-|cul|-|
-ih:680|lit|GB;US|EUO;AN|-|0|W. H. Auden|-|-|cul|-|
-ih:681|lit;mus|DE|EUC|-|0|E. T. A. Hoffmann|Romanticisme|-|cul|-|
-ih:682|fil;soc|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
-ih:683|fil;gen|FR|EUO|-|0|Simone Weil|-|-|cul|-|
-ih:684|lit;mus|RU|EUE|-|0|Lev Tolstoi;Ludwig van Beethoven|-|-|cul|-|
-ih:685|fil;pol|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
-ih:686|fil;gen|FR;UA|EUO;EUE|-|0|Rachel Bespaloff|-|-|cul|-|
-ih:687|lit;mus|US|AN|-|0|Willa Cather|-|-|cul|-|
-ih:688|fil|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
-ih:689|lit;mus|US|AN|-|0|Carson McCullers|-|-|cul|-|
-ih:690|fil;pol|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
-ih:691|lit|IE;FR|EUO|Dublín|0|James Joyce|-|-|cul|-|
-ih:692|lit;mus|ES|EUS|-|0|Juan Benet|-|-|cul|-|
-ih:693|eco;fil;soc|-|GLO|-|0|Paul Lafargue|-|-|cul|-|
-ih:694|lit|PE|AL|-|0|César Vallejo|-|-|cul|-|
-ih:695|eco;soc|US|AN|-|0|-|-|-|pro|-|
-ih:696|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
-ih:697|lit;mus|AR;FR|AL;EUO|París|0|Julio Cortázar|-|-|cul|-|
-ih:698|gen;eco|FR|EUO|-|0|-|-|-|cul|-|
-ih:699|lit;gen|GB|EUO|Londres|0|Virginia Woolf|-|-|cul|-|
-ih:700|lit;mus|AT;CA|EUC|-|0|Thomas Bernhard;Glenn Gould|-|-|cul|-|
+ih:600|lit|CZ|EUC|Praga|0|Franz Kafka|-|-|cul|-|
+ih:601|fil;cie|-|-|-|0|-|-|-|cul|-|
+ih:602|fil;art|DE|EUC|-|0|Walter Benjamin|-|-|cul|-|
+ih:603|lit;art|FR|EUO|París|0|Honoré de Balzac|-|-|cul|-|
+ih:604|fil;pol|-|-|-|0|Sòcrates|-|-|cul|-|
+ih:605|fil;lit|DE|EUC|-|0|Walter Benjamin|-|-|cul|-|
+ih:606|fil;pol|-|-|-|0|-|-|-|cul|-|
+ih:607|fil;rel|DE|EUC|-|0|Walter Benjamin|-|-|cul|-|
+ih:608|lit;art|US;GB|AN;EUO|-|0|Henry James|-|-|cul|-|
+ih:609|fil;pol|-|-|-|0|-|-|-|cul|-|
+ih:610|lit;art|ES;MX|EUS;AL|-|0|Max Aub|-|-|cul|-|
+ih:611|fil;cie|-|GLO|-|0|-|-|-|cul|-|
+ih:612|lit;art|AT;FR|EUC;EUO|Ais de Provença|0|Peter Handke;Paul Cézanne|-|-|cul|-|
+ih:613|pol;fil|GR|EUS|Atenes|0|-|-|grecs|cul|-|
+ih:614|fil;cie|-|GLO|-|0|-|-|-|cul|-|
+ih:615|lit;art|FR|EUO|París|0|Marcel Proust|-|-|cul|-|
+ih:616|pol;fil|IT|EUS|Florència|0|-|-|-|pro|-|
+ih:617|fil;cie|-|GLO|-|0|-|-|-|cul|-|
+ih:618|pol;arq|ES;US|EUS;AN|Barcelona|1|-|-|-|cul|-|
+ih:619|lit;arq|US|AN|-|0|Rebecca Solnit|-|-|cul|-|
+ih:620|lit;art|US|AN|-|0|Kurt Vonnegut|-|-|cul|-|
+ih:621|lit;soc|ES|EUS|Barcelona|1|Francesc Candel|-|immigrants|cul|-|
+ih:622|lit;art|GB|EUO|-|0|Iris Murdoch|-|-|cul|-|
+ih:623|lit|ES|EUS|Barcelona|1|Luis Goytisolo|-|-|cul|-|
+ih:624|soc;cul|-|GLO|-|0|-|-|-|cul|-|
+ih:625|eco;fil|GB|EUO|-|0|Thomas Malthus|-|-|cul|-|
+ih:626|lit|ES|EUS|Sant Adrià de Besòs|1|Javier Pérez Andújar|-|-|cul|-|
+ih:627|eco;fil;cie|-|GLO|-|0|-|-|-|cul|-|
+ih:628|lit;pol|ES|EUS|Barcelona|1|-|-|-|cul|-|
+ih:629|eco;fil;cul|-|GLO|-|0|-|-|-|cul|-|
+ih:630|lit;art|MX|AL|-|0|Verónica Gerber Bicecci|-|-|cul|-|
+ih:631|lit|FR|EUO|-|0|Gustave Flaubert|-|-|cul|-|
+ih:632|pol;art|-|EUO;EUC|-|0|-|Primera Guerra Mundial;Segona Guerra Mundial|-|pro|-|
+ih:633|cul;med|-|GLO|-|0|-|-|-|cul|-|
+ih:634|cul;cie|-|GLO|-|0|-|-|-|cul|-|
+ih:635|lit|FR|EUO|-|0|Gustave Flaubert|-|-|cul|-|
+ih:636|lit;art|ES|EUS|Madrid|0|Federico García Lorca;Rafael Alberti|Generació del 27|-|cul|-|
+ih:637|lit|FR|EUO|París|0|Gustave Flaubert|-|-|cul|-|
+ih:638|lit;gue|PL;IT|EUC;EUS|Auschwitz|0|Primo Levi|Holocaust|jueus|cul|-|
+ih:639|fil;pol|DE|EUC|Frankfurt del Main|0|Theodor Adorno;Max Horkheimer|Escola de Frankfurt|-|cul|-|
+ih:640|lit|FR|EUO|-|0|Gustave Flaubert|-|-|cul|-|
+ih:641|cul;med;fil|-|GLO|-|0|-|-|-|cul|-|
+ih:642|lit|IT;PL;UA|EUS;EUC;EUE|Torí|0|Primo Levi|Holocaust|-|cul|-|
+ih:643|fil;lit;rel|RU|EUE|Sant Petersburg|0|Fiódor Dostoievski|-|-|cul|-|
+ih:644|fil;cul|-|GLO|-|0|-|-|-|cul|-|
+ih:645|lit;cie|IT|EUS|Torí|0|Primo Levi|-|-|cul|-|
+ih:646|arq|FR;CH|EUO|-|0|Le Corbusier|-|-|cul|-|
+ih:647|lit;fil|RU|EUE|-|0|Fiódor Dostoievski;Lev Tolstoi|-|-|cul|-|
+ih:648|lit;gue|IT|EUS|Torí|0|Primo Levi|Holocaust|-|cul|-|
+ih:649|cin|US;FR;DE|AN;EUO;EUC|-|0|Fritz Lang;Jean Renoir|-|-|cul|-|
+ih:650|lit|RU|EUE|-|0|Fiódor Dostoievski|-|-|cul|-|
+ih:651|art;fil;his|-|-|-|0|-|-|-|cul|-|
+ih:652|fil;cul|-|-|-|0|-|-|-|cul|-|
+ih:653|lit;his|IT|EUS|Torí|0|Primo Levi|Holocaust|-|cul|-|
+ih:654|mus|HU;CZ;DE|EUC|-|0|Béla Bartók;Leoš Janáček;Paul Hindemith|-|-|cul|-|
+ih:655|lit|RU|EUE|-|0|Fiódor Dostoievski|-|-|cul|-|
+ih:656|fil;his|-|-|-|0|-|-|-|cul|-|
+ih:657|pol;eco|ES|EUS|Barcelona|1|Francesc Cambó|Lliga Regionalista|-|bio|-|
+ih:658|lit|ES|EUS|Reus|1|Gabriel Ferrater|-|-|bio|-|
+ih:659|lit;pol|RU|EUE|Moscou|0|Marina Tsvetàieva;Anna Akhmàtova;Óssip Mandelxtam;Ióssif Stalin|-|-|cul|-|
+ih:660|fil;pol|DE;US|EUC;AN|-|0|Hannah Arendt|-|-|cul|-|
+ih:661|lit;art|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
+ih:662|fil;pol|DE;US;RU|EUC;AN;EUE|-|0|Hannah Arendt|Nazisme|-|cul|-|
+ih:663|lit|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
+ih:664|fil|DE|EUC|Friburg de Brisgòvia|0|Martin Heidegger|-|-|cul|-|
+ih:665|fil;pol|US|AN|-|0|Hannah Arendt|-|-|cul|-|
+ih:666|lit|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
+ih:667|art|FR;US|EUO;AN|-|0|Marcel Duchamp|Dadaisme|-|cul|-|
+ih:668|fil;dre|IL;DE|PO;EUC|Jerusalem|0|Hannah Arendt;Adolf Eichmann|Judici a Adolf Eichmann;Holocaust|-|cul|-|
+ih:669|fil;pol;soc|FR;GB|EUO|-|0|Charles Fourier;Robert Owen;Henri de Saint-Simon|Socialisme utòpic|-|cul|-|
+ih:670|art;pol|DE;AT|EUC|Munic|0|Paul Klee;Oskar Kokoschka;Ernst Ludwig Kirchner|Art degenerat;Nazisme|-|cul|-|
+ih:671|fil;lit|DE|EUC|-|0|Hannah Arendt;Gotthold Ephraim Lessing|-|-|cul|-|
+ih:672|soc;med;cul|CH;DE|EUC|Ascona|0|-|Lebensreform|-|lloc|-|
+ih:673|lit|ES|EUS|-|1|Gabriel Ferrater|-|-|cul|-|
+ih:674|lit;fil|DE;CH|EUC|Davos|0|Thomas Mann|-|-|cul|-|
+ih:675|fil;pol|US|AN|-|0|Hannah Arendt|-|-|cul|-|
+ih:676|soc;cul|-|EUO;EUC|-|0|-|-|-|pro|-|
+ih:677|soc;cul|US|AN;EUO|-|0|-|Contracultura|-|pro|-|
+ih:678|lit|AT;DE;CZ|EUC|-|0|Rainer Maria Rilke|-|-|cul|-|
+ih:679|lit|GB;US|EUO;AN|-|0|W. H. Auden|-|-|cul|-|
+ih:680|lit;mus|DE|EUC|-|0|E. T. A. Hoffmann|Romanticisme|-|cul|-|
+ih:681|fil;soc|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
+ih:682|fil;gen|FR|EUO|-|0|Simone Weil|-|-|cul|-|
+ih:683|lit;mus|RU|EUE|-|0|Lev Tolstoi;Ludwig van Beethoven|-|-|cul|-|
+ih:684|fil;pol|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
+ih:685|fil;gen|FR;UA|EUO;EUE|-|0|Rachel Bespaloff|-|-|cul|-|
+ih:686|lit;mus|US|AN|-|0|Willa Cather|-|-|cul|-|
+ih:687|fil|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
+ih:688|lit;mus|US|AN|-|0|Carson McCullers|-|-|cul|-|
+ih:689|fil;pol|KR;DE|AO;EUC|-|0|Byung-Chul Han|-|-|cul|-|
+ih:690|lit|IE;FR|EUO|Dublín|0|James Joyce|-|-|cul|-|
+ih:691|lit;mus|ES|EUS|-|0|Juan Benet|-|-|cul|-|
+ih:692|eco;fil;soc|-|GLO|-|0|Paul Lafargue|-|-|cul|-|
+ih:693|lit|PE|AL|-|0|César Vallejo|-|-|cul|-|
+ih:694|eco;soc|US|AN|-|0|-|-|-|pro|-|
+ih:695|lit|AT;SI|EUC;EUS|Duino|0|Rainer Maria Rilke|-|-|cul|-|
+ih:696|lit;mus|AR;FR|AL;EUO|París|0|Julio Cortázar|-|-|cul|-|
+ih:697|gen;eco|FR|EUO|-|0|-|-|-|cul|-|
+ih:698|lit;gen|GB|EUO|Londres|0|Virginia Woolf|-|-|cul|-|
+ih:699|lit;mus|AT;CA|EUC|-|0|Thomas Bernhard;Glenn Gould|-|-|cul|-|
