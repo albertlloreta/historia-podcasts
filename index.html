@@ -131,7 +131,7 @@ a { color: inherit; }
 .tira a { color: inherit; text-decoration: none; }
 .tira a:focus-visible { outline-offset: -3px; }
 .tira-radio { flex: 1; min-width: 0; display: flex; align-items: center; gap: .5rem; min-height: 34px; }
-.tira-lang { flex: none; display: inline-flex; align-items: center; gap: .35rem; margin-left: .5rem; padding: .2rem .7rem; border-radius: 999px; background: rgba(255,255,255,.16); font-size: .78rem; }
+.tira-lang { flex: none; display: inline-flex; align-items: center; gap: .35rem; min-height: 1.5rem; padding: .2rem .7rem; border-radius: 999px; background: rgba(255,255,255,.16); font-size: .78rem; }
 .tira-lang:hover { background: rgba(255,255,255,.28); }
 .tira-in { display: flex; align-items: center; gap: .5rem; min-height: 34px; white-space: nowrap; }
 .tira-play { flex: none; display: grid; color: #f0644d; }
@@ -141,7 +141,7 @@ a { color: inherit; }
 .tira-lema { margin-left: .6rem; opacity: .85; }
 .tira-glitch { display: inline-block; font-weight: 600; padding: .15em 0; filter: url(#glitch); }
 @media (max-width: 800px) { .tira-lema { display: none; } }
-@media (max-width: 520px) { .tira b { font-size: .86rem; } .tira-lang { padding: .15rem .55rem; font-size: .74rem; } }
+@media (max-width: 520px) { .tira b { font-size: .86rem; } .tira-lang { padding: .15rem .55rem; font-size: .74rem; } .tira-idioma span { display: none; } }
 .tira-radio { overflow: hidden; }
 
 /* ── Capçalera: il·lustració a sang (Préaulx) ── */
@@ -442,7 +442,8 @@ a { color: inherit; }
   <span class="tira-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
   <span class="tira-nom"><span class="tira-glitch">La ràdio d’</span><b>historia.allr.cat</b></span>
   <span class="tira-lema">Ràdio digital 24/7 que emet capítols d’història en català.</span></a>
-  <a class="tira-lang" href="https://history.allr.cat/" hreflang="en"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg>Versió en anglès</a>
+  <a class="tira-lang" href="https://liberapay.com/allr/donate" target="_blank" rel="noopener">Dona suport</a>
+  <a class="tira-lang tira-idioma" aria-label="Versió en anglès" title="Versió en anglès" href="https://history.allr.cat/" hreflang="en"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg><span>Versió en anglès</span></a>
 </span></div>
 <header class="hero">
   <div class="wrap hero-in">
@@ -498,6 +499,7 @@ a { color: inherit; }
     <li><a href="https://www.instituthumanitats.org/ca/arxiu" target="_blank" rel="noopener">Institut d'Humanitats de Barcelona</a> (<span data-count="institut-humanitats"></span> capítols)</li>
     <li><a href="http://arxiudigital.ateneubcn.cat/" target="_blank" rel="noopener">Arxiu de la Paraula de l'Ateneu Barcelonès</a> (<span data-count="ateneu"></span> conferències, CC BY-NC-ND)</li>
   </ul>
+  <p class="credit foot-credit">Aquesta web és gratuïta i sense publicitat pròpia. Si t’és útil, <a href="https://liberapay.com/allr/donate" target="_blank" rel="noopener">pots donar-me suport a Liberapay</a>. Les aportacions són per a la meva feina, no per als pòdcasts ni les conferències, que són dels seus autors.</p>
   <p class="credit foot-credit">Un projecte d’<a href="https://allr.cat" target="_blank" rel="noopener">Albert Lloreta</a>, en català i en anglès: <a href="https://history.allr.cat" lang="en">History in Podcasts</a> (history.allr.cat) recull pòdcasts i conferències d’història en anglès, amb <a href="https://history.allr.cat/radio/" lang="en">ràdio pròpia</a>.</p>
   <p class="credit foot-credit">Vibecoded amb carinyo · <a href="https://allr.cat" target="_blank" rel="noopener">allr.cat</a> · <a href="https://github.com/albertlloreta/historia-podcasts" target="_blank" rel="noopener">Codi obert a GitHub</a> · <a href="/avis-legal">Avís legal i privadesa</a></p>
 </footer>
