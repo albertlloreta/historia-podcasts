@@ -483,14 +483,22 @@ $('mapa').onpointermove = e => {
 };
 $('mapa').onpointerup = $('mapa').onpointercancel = e => { dits.delete(e.pointerId); if (!dits.size) $('mapa').classList.remove('mou'); };
 
-// ── Obres de fons ── primer la més propera en data al capítol; cada 45 s, una altra de la mateixa època
+// ── Obres de fons ── de la mateixa època: primer les de la regió del capítol, de la data més propera a la més llunyana;
+// si n'hi ha menys de quatre, s'hi afegeixen les globals i després les altres més properes. Canvien cada 90 s.
 const obres = fetch('art/obres.json').then(r => r.json()).catch(() => []);
 let obraActual = null;
+function triaFons(totes, { rang, era, regions }) {
+  const mig = (rang[0] + Math.min(rang[1], 2030)) / 2, r = new Set(regions || []);
+  const set = totes.filter(o => o.era === era).sort((a, b) => Math.abs(a.any - mig) - Math.abs(b.any - mig));
+  if (!r.size || r.has('GLO')) return set.slice(0, 8);
+  const seves = set.filter(o => o.reg.some(x => r.has(x))).slice(0, 8), altres = set.filter(o => !seves.includes(o));
+  return [...seves, ...altres.filter(o => o.reg.includes('GLO')), ...altres.filter(o => !o.reg.includes('GLO'))].slice(0, Math.max(4, seves.length));
+}
 async function pintaFons() {
-  const mig = (dades.rang[0] + Math.min(dades.rang[1], 2030)) / 2;
-  const set = (await obres).filter(o => o.era === dades.era).sort((a, b) => Math.abs(a.any - mig) - Math.abs(b.any - mig));
+  const totes = await obres;
+  const set = triaFons(totes, dades);
   if (!set.length) return;
-  const o = set[Math.floor(Math.max(0, ara() - actual.inici) / 45) % set.length];
+  const o = set[Math.floor(Math.max(0, ara() - actual.inici) / 90) % set.length];
   if (o === obraActual) return;
   obraActual = o;
   const img = el('img', { src: `art/${o.f}.webp`, alt: '' });
