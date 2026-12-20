@@ -66,9 +66,12 @@ function distancia(a, b, max) {
 
 export function creaMotor(episodis, alies = {}) {
   const N = episodis.length;
-  const index = new Map();          // arrel → Map(capítol → freqüència ponderada)
+  const index = new Map();          // arrel → { ids: capítols en ordre, tf: freqüència ponderada }
   const llargada = new Float32Array(N);
-  const textos = new Array(N);      // títol + descripció normalitzats, per a les frases exactes
+  // Títol + descripció normalitzats, per a les frases exactes: només es fan quan calen (arrencar el Worker té límit de CPU)
+  const textos = new Array(N);
+  const textDe = i => (textos[i] ??= ' ' + norm(`${episodis[i].titol} ${senseInstitucions(episodis[i].descripcio)}`).replace(/[^a-z0-9·ç]+/g, ' ') + ' ');
+  const arrels = new Map();         // paraula → arrel: la majoria es repeteixen
 
   episodis.forEach((e, i) => {
     let ll = 0;
@@ -76,16 +79,17 @@ export function creaMotor(episodis, alies = {}) {
       for (const valor of camp(e, alies)) {
         if (valor == null || valor === '') continue;
         for (const w of paraules(valor)) {
-          const a = arrel(w);
+          let a = arrels.get(w);
+          if (a === undefined) arrels.set(w, (a = arrel(w)));
           let p = index.get(a);
-          if (!p) index.set(a, (p = new Map()));
-          p.set(i, (p.get(i) || 0) + pes);
+          if (!p) index.set(a, (p = { ids: [], tf: [] }));
+          const u = p.ids.length - 1;
+          if (u >= 0 && p.ids[u] === i) p.tf[u] += pes; else { p.ids.push(i); p.tf.push(pes); }
           ll += pes;
         }
       }
     }
     llargada[i] = ll;
-    textos[i] = ' ' + norm(`${e.titol} ${senseInstitucions(e.descripcio)}`).replace(/[^a-z0-9·ç]+/g, ' ') + ' ';
   });
 
   const vocab = [...index.keys()].sort();
@@ -133,7 +137,7 @@ export function creaMotor(episodis, alies = {}) {
 
   function conjunt(termes) {
     const s = new Set();
-    for (const t of termes) for (const i of index.get(t).keys()) s.add(i);
+    for (const t of termes) for (const i of index.get(t).ids) s.add(i);
     return s;
   }
 
@@ -159,8 +163,9 @@ export function creaMotor(episodis, alies = {}) {
       const vist = new Map();
       for (const t of termes) {
         const p = index.get(t);
-        const idf = Math.log(1 + (N - p.size + 0.5) / (p.size + 0.5));
-        for (const [i, tf] of p) {
+        const n = p.ids.length, idf = Math.log(1 + (N - n + 0.5) / (n + 0.5));
+        for (let k = 0; k < n; k++) {
+          const i = p.ids[k], tf = p.tf[k];
           const s = idf * (tf * (k1 + 1)) / (tf + k1 * (1 - b + b * llargada[i] / mitjana)) * (exacte ? 1 : 0.6);
           if (s > (vist.get(i) || 0)) vist.set(i, s);
         }
@@ -173,7 +178,7 @@ export function creaMotor(episodis, alies = {}) {
     // Frase exacta («guerra civil» seguides) puja
     const frase = ws => ' ' + ws.join(' ') + ' ';
     const f = q.length > 1 ? frase(norm(text).split(/[^a-z0-9·ç]+/).filter(Boolean)) : null;
-    const res = ids.map(i => ({ i, punts: punts.get(i) * (f && textos[i].includes(f) ? 1.5 : 1) * (parcial ? quantes.get(i) / q.length : 1) }));
+    const res = ids.map(i => ({ i, punts: punts.get(i) * (f && textDe(i).includes(f) ? 1.5 : 1) * (parcial ? quantes.get(i) / q.length : 1) }));
     res.sort((x, y) => y.punts - x.punts || x.i - y.i);
     return { resultats: res, parcial };
   }

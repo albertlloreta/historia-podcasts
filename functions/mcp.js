@@ -71,7 +71,12 @@ function video(e) {
   return null;
 }
 
-// Índex: es construeix en carregar el mòdul (un cop per instància)
+// Noms etiquetats, per al filtre «personatge»: només es preparen quan calen
+const nomsDe = rec => (rec.tNoms ??= norm([...[...(rec.e.personatges || []), ...(rec.e.esdeveniments || [])].map(p => p.nom),
+  ...(rec.e.civilitzacions || []), rec.e.lloc?.nom, rec.e.serie, rec.e.curs].join(' ')));
+
+// Índex: es construeix en carregar el mòdul (un cop per instància). L'arrencada té límit de CPU a Cloudflare: si la
+// publicació falla amb «Script startup exceeded CPU time limit», cal alleugerir creaMotor (cerca.js).
 const EPISODIS = [];
 const PER_ID = new Map();
 for (const llista of [pdt, eg, sons, ih, ateneu]) {
@@ -79,12 +84,7 @@ for (const llista of [pdt, eg, sons, ih, ateneu]) {
     const f = FONTS[e.podcast];
     if (!f) return;
     const id = `${f.prefix}:${e[f.clau] ?? `p${i}`}`;
-    const noms = [...(e.personatges || []), ...(e.esdeveniments || [])].map(p => p.nom);
-    const rec = {
-      e, id,
-      rang: parseRange(e.data_historica),
-      tNoms: norm([...noms, ...(e.civilitzacions || []), e.lloc?.nom, e.serie, e.curs].join(' ')),
-    };
+    const rec = { e, id, rang: parseRange(e.data_historica) };
     EPISODIS.push(rec);
     PER_ID.set(id, rec);
   });
@@ -155,7 +155,7 @@ function cerca(a) {
     if (a.pais && !e.paisos?.includes(a.pais.toUpperCase())) continue;
     if (a.tipus && e.tipus !== a.tipus) continue;
     if (a.ambit_catala && !e.ambit_catala) continue;
-    if (pers && !rec.tNoms.includes(pers)) continue;
+    if (pers && !nomsDe(rec).includes(pers)) continue;
     // Quina part del capítol cau dins del període demanat (1 = tot)
     let ajust = 1;
     if (rec.rang && (des != null || fins != null)) {
