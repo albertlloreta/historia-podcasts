@@ -449,7 +449,7 @@ a { color: inherit; }
   <span class="tira-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
   <span class="tira-nom"><span class="tira-glitch">La ràdio d’</span><b>historia.allr.cat</b></span>
   <span class="tira-lema">Ràdio digital 24/7 que emet capítols d’història en català.</span></a>
-  <a class="tira-lang" href="https://ko-fi.com/allrallr" target="_blank" rel="noopener">Dona suport <span aria-hidden="true" style="white-space:nowrap">&lt;3</span></a>
+  <a class="tira-lang" href="#suport" onclick="event.preventDefault();let n=0;const e=document.getElementById('suport'),f=()=>{e.scrollIntoView({block:'center',behavior:'instant'});if(n++<20)requestAnimationFrame(f)};f()">Dona suport <span aria-hidden="true" style="white-space:nowrap">&lt;3</span></a>
   <a class="tira-lang tira-idioma" aria-label="Versió en anglès" title="Versió en anglès" href="https://history.allr.cat/" hreflang="en"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg><span>Versió en anglès</span></a>
 </span></div>
 <header class="hero">
@@ -507,7 +507,7 @@ a { color: inherit; }
     <li><a href="http://arxiudigital.ateneubcn.cat/" target="_blank" rel="noopener">Arxiu de la Paraula de l'Ateneu Barcelonès</a> (<span data-count="ateneu"></span> conferències, CC BY-NC-ND)</li>
   </ul>
   <p class="credit foot-credit">Aquesta web és gratuïta i sense publicitat pròpia. Si t’és útil, pots donar-me suport. Les aportacions són per a la meva feina, no per als pòdcasts ni les conferències, que són dels seus autors.</p>
-  <div class="suport">
+  <div class="suport" id="suport">
     <a href="https://ko-fi.com/allrallr" target="_blank" rel="noopener"><img class="tassa" src="img/suport/kofi.png" width="28" height="28" alt="" loading="lazy">Convida’m a un Ko-fi</a>
     <a href="https://allr.aixeta.cat/ca/subscriptions" target="_blank" rel="noopener"><img src="img/suport/aixeta.png" width="28" height="28" alt="" loading="lazy">Fes-te mecenes a l’Aixeta</a>
   </div>

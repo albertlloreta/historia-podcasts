@@ -157,6 +157,13 @@ footer { margin-top: 3.5rem; background: var(--bg-2); font-size: 0.92rem; color:
 footer .wrap { padding-top: 1.5rem; padding-bottom: calc(1.75rem + env(safe-area-inset-bottom)); }
 footer p { max-width: 75ch; }
 footer p + p { margin-top: .5rem; }
+.suport { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0; }
+.suport a { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.45rem 1rem 0.45rem 0.6rem; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 99px; color: var(--fg); font-size: 0.95rem; line-height: 1.3; text-decoration: none; }
+.suport a:hover { border-color: var(--fg); }
+.suport img { width: 28px; height: 28px; object-fit: contain; }
+.suport a:hover .tassa { animation: tassa 0.6s; }
+@keyframes tassa { 25%, 75% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+@media (prefers-reduced-motion: reduce) { .suport a:hover .tassa { animation: none; } }
 #xifres { font: 400 1.35rem/1.3 var(--titol); color: var(--fg); margin-bottom: .9rem; text-wrap: balance; }
 
 /* ── Mòbil: una pantalla tranquil·la, amb l'obra a dalt i el capítol i el botó a baix ── */
@@ -228,7 +235,7 @@ footer p + p { margin-top: .5rem; }
 <div class="escena">
   <div class="fons" id="fons" aria-hidden="true"></div>
   <header class="cap wrap">
-    <div class="idioma"><a href="https://ko-fi.com/allrallr" target="_blank" rel="noopener"><span>Dona suport&nbsp;&lt;3</span></a><a href="https://history.allr.cat/radio/" hreflang="en" aria-label="Versió en anglès" title="Versió en anglès"><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg><b>Versió en anglès</b></span></a></div>
+    <div class="idioma"><a href="#suport" onclick="event.preventDefault();document.getElementById('suport').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})"><span>Dona suport&nbsp;&lt;3</span></a><a href="https://history.allr.cat/radio/" hreflang="en" aria-label="Versió en anglès" title="Versió en anglès"><span><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.7 5.7 3.7 9s-1.2 6.3-3.7 9c-2.5-2.7-3.7-5.7-3.7-9S9.5 5.7 12 3z"/></svg><b>Versió en anglès</b></span></a></div>
     <p class="nom"><span id="ones">La ràdio d’</span><a href="/" target="_blank" title="Tots els capítols, en ordre cronològic">historia.allr.cat</a></p>
     <p id="oients" role="status"></p>
     <p class="lema">Ràdio digital 24/7 que emet capítols d’història en català.</p>
@@ -285,7 +292,11 @@ footer p + p { margin-top: .5rem; }
   <p id="xifres" hidden></p>
   <p>Aquesta és una ràdio digital vint-i-quatre hores que emet capítols de diversos pòdcasts i conferències d’història en català. Tots els capítols es reprodueixen des dels servidors de cada projecte: aquesta pàgina només n’és una visualització addicional.</p>
   <p><a href="/" target="_blank">Tots els capítols, en ordre cronològic</a>. <a href="/avis-legal.html" target="_blank">Avís legal i privadesa</a>.</p>
-  <p>Aquesta web és gratuïta i sense publicitat pròpia. Si t’és útil, pots fer una <a href="https://ko-fi.com/allrallr" target="_blank" rel="noopener">aportació puntual a Ko-fi</a>, sense registrar-te, o <a href="https://allr.aixeta.cat/ca/subscriptions" target="_blank" rel="noopener">fer-te mecenes a l’Aixeta</a>. Les aportacions són per a la meva feina, no per als pòdcasts ni les conferències, que són dels seus autors.</p>
+  <p>Aquesta web és gratuïta i sense publicitat pròpia. Si t’és útil, pots donar-me suport. Les aportacions són per a la meva feina, no per als pòdcasts ni les conferències, que són dels seus autors.</p>
+  <div class="suport" id="suport">
+    <a href="https://ko-fi.com/allrallr" target="_blank" rel="noopener"><img class="tassa" src="/img/suport/kofi.png" width="28" height="28" alt="" loading="lazy">Convida’m a un Ko-fi</a>
+    <a href="https://allr.aixeta.cat/ca/subscriptions" target="_blank" rel="noopener"><img src="/img/suport/aixeta.png" width="28" height="28" alt="" loading="lazy">Fes-te mecenes a l’Aixeta</a>
+  </div>
   <p>Un projecte d’<a href="https://allr.cat" target="_blank" rel="noopener">Albert Lloreta</a>, en català i en anglès. En anglès: <a href="https://history.allr.cat/radio/" lang="en">Radio history.allr.cat</a> i <a href="https://history.allr.cat/" lang="en">History in Podcasts</a>.</p>
 </div></footer>
 <audio id="audio" preload="none"></audio>
