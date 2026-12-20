@@ -189,6 +189,13 @@ a { color: inherit; }
 .credit { color: var(--faint); font-size: 0.78rem; }
 .credit a { color: inherit; }
 .foot-credit { margin-top: 1.25rem; }
+.suport { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0; }
+.suport a { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.45rem 1rem 0.45rem 0.6rem; border: 1px solid var(--faint); border-radius: 99px; color: var(--fg); font-size: 0.95rem; line-height: 1.3; text-decoration: none; }
+.suport a:hover { border-color: var(--fg); }
+.suport img { width: 28px; height: 28px; object-fit: contain; }
+.suport a:hover .tassa { animation: tassa 0.6s; }
+@keyframes tassa { 25%, 75% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+@media (prefers-reduced-motion: reduce) { .suport a:hover .tassa { animation: none; } }
 
 /* ── Èpoques ── */
 .era-section { margin-bottom: 0.75rem; }
@@ -499,7 +506,11 @@ a { color: inherit; }
     <li><a href="https://www.instituthumanitats.org/ca/arxiu" target="_blank" rel="noopener">Institut d'Humanitats de Barcelona</a> (<span data-count="institut-humanitats"></span> capítols)</li>
     <li><a href="http://arxiudigital.ateneubcn.cat/" target="_blank" rel="noopener">Arxiu de la Paraula de l'Ateneu Barcelonès</a> (<span data-count="ateneu"></span> conferències, CC BY-NC-ND)</li>
   </ul>
-  <p class="credit foot-credit">Aquesta web és gratuïta i sense publicitat pròpia. Si t’és útil, pots fer una <a href="https://ko-fi.com/allrallr" target="_blank" rel="noopener">aportació puntual a Ko-fi</a>, sense registrar-te, o <a href="https://allr.aixeta.cat/ca/subscriptions" target="_blank" rel="noopener">fer-te mecenes a l’Aixeta</a>. Les aportacions són per a la meva feina, no per als pòdcasts ni les conferències, que són dels seus autors.</p>
+  <p class="credit foot-credit">Aquesta web és gratuïta i sense publicitat pròpia. Si t’és útil, pots donar-me suport. Les aportacions són per a la meva feina, no per als pòdcasts ni les conferències, que són dels seus autors.</p>
+  <div class="suport">
+    <a href="https://ko-fi.com/allrallr" target="_blank" rel="noopener"><img class="tassa" src="img/suport/kofi.png" width="28" height="28" alt="" loading="lazy">Convida’m a un Ko-fi</a>
+    <a href="https://allr.aixeta.cat/ca/subscriptions" target="_blank" rel="noopener"><img src="img/suport/aixeta.png" width="28" height="28" alt="" loading="lazy">Fes-te mecenes a l’Aixeta</a>
+  </div>
   <p class="credit foot-credit">Un projecte d’<a href="https://allr.cat" target="_blank" rel="noopener">Albert Lloreta</a>, en català i en anglès: <a href="https://history.allr.cat" lang="en">History in Podcasts</a> (history.allr.cat) recull pòdcasts i conferències d’història en anglès, amb <a href="https://history.allr.cat/radio/" lang="en">ràdio pròpia</a>.</p>
   <p class="credit foot-credit">Vibecoded amb carinyo · <a href="https://allr.cat" target="_blank" rel="noopener">allr.cat</a> · <a href="https://github.com/albertlloreta/historia-podcasts" target="_blank" rel="noopener">Codi obert a GitHub</a> · <a href="/avis-legal">Avís legal i privadesa</a></p>
 </footer>
